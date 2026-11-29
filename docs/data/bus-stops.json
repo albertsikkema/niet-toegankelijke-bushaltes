@@ -1,9 +1,9 @@
 {
-  "generated": "2026-11-28T06:14:27.321Z",
+  "generated": "2026-11-29T06:14:24.607Z",
   "totals": {
-    "totalBusQuays": 42399,
-    "inaccessibleBusQuays": 28132,
-    "authorities": 384
+    "totalBusQuays": 42407,
+    "inaccessibleBusQuays": 28134,
+    "authorities": 383
   },
   "authorities": {
     "G0748": {
@@ -28895,20 +28895,6 @@
           "concessionProvider": "PNH"
         },
         {
-          "code": "NL:Q:59401770",
-          "name": "Media Park",
-          "town": "Hilversum",
-          "street": "Mies Bouwmanboulevard",
-          "lat": 52.23749,
-          "lon": 5.17369,
-          "shelter": true,
-          "wheelchairAccessible": true,
-          "visuallyAccessible": false,
-          "compassDirection": 161,
-          "mutationDate": null,
-          "concessionProvider": "PNH"
-        },
-        {
           "code": "NL:Q:59401780",
           "name": "Media Park",
           "town": "Hilversum",
@@ -28920,6 +28906,20 @@
           "visuallyAccessible": false,
           "compassDirection": 340,
           "mutationDate": "2019-02-07",
+          "concessionProvider": "PNH"
+        },
+        {
+          "code": "NL:Q:59401770",
+          "name": "Media Park",
+          "town": "Hilversum",
+          "street": "Mies Bouwmanboulevard",
+          "lat": 52.23749,
+          "lon": 5.17369,
+          "shelter": true,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 161,
+          "mutationDate": null,
           "concessionProvider": "PNH"
         },
         {
@@ -86762,9 +86762,23 @@
       "email": "gemeente@stedebroec.nl",
       "website": "http://www.stedebroec.nl",
       "phone": "(0228) 51 01 11",
-      "totalBusQuays": 19,
-      "inaccessibleCount": 14,
+      "totalBusQuays": 21,
+      "inaccessibleCount": 15,
       "stops": [
+        {
+          "code": "NL:Q:38400001",
+          "name": "Broekerhavenweg richting Enkhuizen",
+          "town": "Bovenkarspel",
+          "street": "Broekerhavenweg",
+          "lat": 52.696195,
+          "lon": 5.252598,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 0,
+          "mutationDate": null,
+          "concessionProvider": "PNH"
+        },
         {
           "code": "NL:Q:38400120",
           "name": "Florasingel",
@@ -102632,7 +102646,7 @@
       "email": "gemeente@leeuwarden.nl",
       "website": "http://www.leeuwarden.nl",
       "phone": "14 058",
-      "totalBusQuays": 379,
+      "totalBusQuays": 380,
       "inaccessibleCount": 213,
       "stops": [
         {
@@ -210736,20 +210750,6 @@
           "concessionProvider": "PNH"
         },
         {
-          "code": "NL:Q:59560210",
-          "name": "Land en Bosch",
-          "town": "'s-Graveland",
-          "street": "Leeuwenlaan",
-          "lat": 52.2385,
-          "lon": 5.135119,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 89,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "PNH"
-        },
-        {
           "code": "NL:Q:59560220",
           "name": "Land en Bosch",
           "town": "'s-Graveland",
@@ -210760,6 +210760,20 @@
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
           "compassDirection": 269,
+          "mutationDate": "2020-02-19",
+          "concessionProvider": "PNH"
+        },
+        {
+          "code": "NL:Q:59560210",
+          "name": "Land en Bosch",
+          "town": "'s-Graveland",
+          "street": "Leeuwenlaan",
+          "lat": 52.2385,
+          "lon": 5.135119,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 89,
           "mutationDate": "2020-02-19",
           "concessionProvider": "PNH"
         },
@@ -211002,20 +211016,6 @@
           "concessionProvider": "PNH"
         },
         {
-          "code": "NL:Q:59560470",
-          "name": "Kerklaan",
-          "town": "Kortenhoef",
-          "street": "Kerklaan",
-          "lat": 52.238629,
-          "lon": 5.120302,
-          "shelter": true,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 288,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "PNH"
-        },
-        {
           "code": "NL:Q:59560420",
           "name": "Kerklaan",
           "town": "Kortenhoef",
@@ -211026,6 +211026,20 @@
           "wheelchairAccessible": true,
           "visuallyAccessible": false,
           "compassDirection": 108,
+          "mutationDate": "2020-02-19",
+          "concessionProvider": "PNH"
+        },
+        {
+          "code": "NL:Q:59560470",
+          "name": "Kerklaan",
+          "town": "Kortenhoef",
+          "street": "Kerklaan",
+          "lat": 52.238629,
+          "lon": 5.120302,
+          "shelter": true,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 288,
           "mutationDate": "2020-02-19",
           "concessionProvider": "PNH"
         },
@@ -224083,7 +224097,7 @@
       "email": "gemeente@amsterdam.nl",
       "website": "http://www.amsterdam.nl",
       "phone": "14 020",
-      "totalBusQuays": 1103,
+      "totalBusQuays": 1105,
       "inaccessibleCount": 487,
       "stops": [
         {
@@ -259496,8 +259510,8 @@
       "email": "gemeente@voorneaanzee.nl",
       "website": "http://www.voorneaanzee.nl",
       "phone": "14 0181",
-      "totalBusQuays": 133,
-      "inaccessibleCount": 97,
+      "totalBusQuays": 136,
+      "inaccessibleCount": 100,
       "stops": [
         {
           "code": "NL:Q:52670450",
@@ -259920,6 +259934,20 @@
           "concessionProvider": "MRDH"
         },
         {
+          "code": "NL:Q:52760640",
+          "name": "Hopperweg",
+          "town": "Hellevoetsluis",
+          "street": "Hopperweg",
+          "lat": 51.838807,
+          "lon": 4.180376,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 126,
+          "mutationDate": null,
+          "concessionProvider": "MRDH"
+        },
+        {
           "code": "NL:Q:52760130",
           "name": "J.Blankenstraat",
           "town": "Hellevoetsluis",
@@ -260256,6 +260284,20 @@
           "concessionProvider": "MRDH"
         },
         {
+          "code": "NL:Q:52760630",
+          "name": "Voltaweg",
+          "town": "Hellevoetsluis",
+          "street": "Hopperweg",
+          "lat": 51.842722,
+          "lon": 4.181899,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 208,
+          "mutationDate": null,
+          "concessionProvider": "MRDH"
+        },
+        {
           "code": "NL:Q:52760160",
           "name": "Winkelcentrum",
           "town": "Hellevoetsluis",
@@ -260434,6 +260476,20 @@
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
           "compassDirection": 306,
+          "mutationDate": null,
+          "concessionProvider": "MRDH"
+        },
+        {
+          "code": "NL:Q:52660090",
+          "name": "Julianastraat",
+          "town": "Oudenhoorn",
+          "street": "Leuneweg",
+          "lat": 51.827753,
+          "lon": 4.193821,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 123,
           "mutationDate": null,
           "concessionProvider": "MRDH"
         },
@@ -275095,8 +275151,8 @@
       "email": "gemeente@weert.nl",
       "website": "http://www.weert.nl",
       "phone": "(0495) 57 50 00",
-      "totalBusQuays": 97,
-      "inaccessibleCount": 92,
+      "totalBusQuays": 100,
+      "inaccessibleCount": 93,
       "stops": [
         {
           "code": "NL:Q:68660100",
@@ -275376,6 +275432,20 @@
           "visuallyAccessible": false,
           "compassDirection": 32,
           "mutationDate": "2017-12-01",
+          "concessionProvider": "LMB"
+        },
+        {
+          "code": "NL:Q:68600001",
+          "name": "Busstation Stationsplein",
+          "town": "Weert",
+          "street": "Sint Maartenslaan",
+          "lat": 51.249004,
+          "lon": 5.705691,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 90,
+          "mutationDate": null,
           "concessionProvider": "LMB"
         },
         {
@@ -281889,12 +281959,12 @@
           "name": "Collenstaartweg",
           "town": "Hulsen",
           "street": "Collenstaartweg",
-          "lat": 52.377887,
-          "lon": 6.471979,
+          "lat": 52.376767,
+          "lon": 6.471781,
           "shelter": false,
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
-          "compassDirection": 108,
+          "compassDirection": 135,
           "mutationDate": "2020-02-19",
           "concessionProvider": "OVS"
         },
@@ -281903,12 +281973,12 @@
           "name": "Collenstaartweg",
           "town": "Hulsen",
           "street": "Collenstaartweg",
-          "lat": 52.377864,
-          "lon": 6.472351,
+          "lat": 52.376836,
+          "lon": 6.471825,
           "shelter": false,
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
-          "compassDirection": 292,
+          "compassDirection": 315,
           "mutationDate": "2020-02-19",
           "concessionProvider": "OVS"
         },
@@ -350410,59 +350480,6 @@
           "compassDirection": 146,
           "mutationDate": "2006-01-01",
           "concessionProvider": "VRA"
-        }
-      ]
-    },
-    "G0530": {
-      "type": "gemeente",
-      "name": "Gemeente Voorne aan Zee",
-      "email": "gemeente@voorneaanzee.nl",
-      "website": "http://www.voorneaanzee.nl",
-      "phone": "14 0181",
-      "totalBusQuays": 3,
-      "inaccessibleCount": 3,
-      "stops": [
-        {
-          "code": "NL:Q:52760640",
-          "name": "Hopperweg",
-          "town": "Hellevoetsluis",
-          "street": "Hopperweg",
-          "lat": 51.838807,
-          "lon": 4.180376,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 126,
-          "mutationDate": null,
-          "concessionProvider": "MRDH"
-        },
-        {
-          "code": "NL:Q:52760630",
-          "name": "Voltaweg",
-          "town": "Hellevoetsluis",
-          "street": "Hopperweg",
-          "lat": 51.842722,
-          "lon": 4.181899,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 208,
-          "mutationDate": null,
-          "concessionProvider": "MRDH"
-        },
-        {
-          "code": "NL:Q:52660090",
-          "name": "Julianastraat",
-          "town": "Oudenhoorn",
-          "street": "Leuneweg",
-          "lat": 51.827753,
-          "lon": 4.193821,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 123,
-          "mutationDate": null,
-          "concessionProvider": "MRDH"
         }
       ]
     },

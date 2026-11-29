@@ -1,12 +1,12 @@
 {
-  "generated": "2026-11-28T06:14:27.333Z",
+  "generated": "2026-11-29T06:14:24.618Z",
   "totals": {
-    "totalBusQuays": 42399,
-    "inaccessibleBusQuays": 28132,
+    "totalBusQuays": 42407,
+    "inaccessibleBusQuays": 28134,
     "inaccessiblePct": 66,
-    "wheelchairInaccessible": 20248,
+    "wheelchairInaccessible": 20250,
     "wheelchairPct": 48,
-    "visuallyInaccessible": 26472,
+    "visuallyInaccessible": 26474,
     "visualPct": 62
   },
   "worstGemeentes": [
@@ -159,7 +159,7 @@
       "code": "G0363",
       "name": "Gemeente Amsterdam",
       "type": "gemeente",
-      "total": 1103,
+      "total": 1105,
       "inaccessible": 487,
       "pct": 44,
       "wheelchair": 380,
@@ -350,7 +350,7 @@
       "code": "G0363",
       "name": "Gemeente Amsterdam",
       "type": "gemeente",
-      "total": 1103,
+      "total": 1105,
       "inaccessible": 487,
       "pct": 44,
       "wheelchair": 380,
@@ -361,7 +361,7 @@
       "code": "G0080",
       "name": "Gemeente Leeuwarden",
       "type": "gemeente",
-      "total": 379,
+      "total": 380,
       "inaccessible": 213,
       "pct": 56,
       "wheelchair": 179,
@@ -619,11 +619,11 @@
     {
       "type": "gemeente",
       "label": "Gemeente",
-      "total": 37178,
-      "inaccessible": 24227,
+      "total": 37186,
+      "inaccessible": 24229,
       "pct": 65,
-      "wheelchair": 17350,
-      "visual": 22770
+      "wheelchair": 17352,
+      "visual": 22772
     },
     {
       "type": "provincie",
@@ -655,8 +655,8 @@
   ],
   "conclusions": {
     "hasZeroPct": false,
-    "gemeentesOver50": 261,
-    "totalGemeentes": 344,
+    "gemeentesOver50": 260,
+    "totalGemeentes": 343,
     "gemeentesOver50Pct": 76,
     "visualPct": 62,
     "wheelchairPct": 48,

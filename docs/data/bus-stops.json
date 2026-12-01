@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-30T06:22:57.774Z",
+  "generated": "2026-12-01T06:21:24.236Z",
   "totals": {
     "totalBusQuays": 42407,
-    "inaccessibleBusQuays": 28134,
+    "inaccessibleBusQuays": 28141,
     "authorities": 383
   },
   "authorities": {
@@ -86417,7 +86417,7 @@
           "shelter": false,
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
-          "compassDirection": 102,
+          "compassDirection": 278,
           "mutationDate": null,
           "concessionProvider": "PNB"
         },
@@ -86450,20 +86450,6 @@
           "concessionProvider": "PNB"
         },
         {
-          "code": "NL:Q:63290120",
-          "name": "Vestingstraat",
-          "town": "Oudheusden",
-          "street": "Vestingstraat",
-          "lat": 51.727843,
-          "lon": 5.134251,
-          "shelter": true,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 276,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "PNB"
-        },
-        {
           "code": "NL:Q:63290230",
           "name": "Vestingstraat",
           "town": "Oudheusden",
@@ -86475,6 +86461,20 @@
           "visuallyAccessible": false,
           "compassDirection": 97,
           "mutationDate": "2018-09-02",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63290120",
+          "name": "Vestingstraat",
+          "town": "Oudheusden",
+          "street": "Vestingstraat",
+          "lat": 51.727843,
+          "lon": 5.134251,
+          "shelter": true,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 276,
+          "mutationDate": "2020-02-19",
           "concessionProvider": "PNB"
         },
         {
@@ -93803,7 +93803,7 @@
       "website": "http://www.leidschendam-voorburg.nl",
       "phone": "14 070",
       "totalBusQuays": 79,
-      "inaccessibleCount": 31,
+      "inaccessibleCount": 32,
       "stops": [
         {
           "code": "NL:Q:42027201",
@@ -94026,6 +94026,20 @@
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
           "compassDirection": 48,
+          "mutationDate": null,
+          "concessionProvider": "MRDH"
+        },
+        {
+          "code": "NL:Q:32017703",
+          "name": "Essesteijn",
+          "town": "Voorburg",
+          "street": "Monseigneur van Steelaan",
+          "lat": 52.087163,
+          "lon": 4.371648,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 320,
           "mutationDate": null,
           "concessionProvider": "MRDH"
         },
@@ -102647,7 +102661,7 @@
       "website": "http://www.leeuwarden.nl",
       "phone": "14 058",
       "totalBusQuays": 380,
-      "inaccessibleCount": 213,
+      "inaccessibleCount": 214,
       "stops": [
         {
           "code": "NL:Q:20320300",
@@ -104719,6 +104733,20 @@
           "visuallyAccessible": false,
           "compassDirection": 264,
           "mutationDate": "2019-02-07",
+          "concessionProvider": "FR"
+        },
+        {
+          "code": "NL:Q:20000001",
+          "name": "Stationsplein",
+          "town": "Leeuwarden",
+          "street": "Stationsweg",
+          "lat": 53.196682,
+          "lon": 5.792532,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 67,
+          "mutationDate": null,
           "concessionProvider": "FR"
         },
         {
@@ -138310,7 +138338,7 @@
       "website": "http://www.delft.nl",
       "phone": "14 015",
       "totalBusQuays": 171,
-      "inaccessibleCount": 126,
+      "inaccessibleCount": 127,
       "stops": [
         {
           "code": "NL:Q:42008402",
@@ -139948,6 +139976,20 @@
           "visuallyAccessible": false,
           "compassDirection": 60,
           "mutationDate": "2018-01-01",
+          "concessionProvider": "MRDH"
+        },
+        {
+          "code": "NL:Q:54260001",
+          "name": "Voorzijde station- Coenderstraat",
+          "town": "Delft",
+          "street": "Coenderstraat",
+          "lat": 52.00651,
+          "lon": 4.355862,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 338,
+          "mutationDate": null,
           "concessionProvider": "MRDH"
         },
         {
@@ -144783,20 +144825,6 @@
           "concessionProvider": "ALM"
         },
         {
-          "code": "NL:Q:58650170",
-          "name": "Spanningsveld",
-          "town": "Almere Stad",
-          "street": "OPENBAAR VERVOERBAAN",
-          "lat": 52.356442,
-          "lon": 5.201062,
-          "shelter": true,
-          "wheelchairAccessible": true,
-          "visuallyAccessible": false,
-          "compassDirection": 282,
-          "mutationDate": "2019-03-14",
-          "concessionProvider": "ALM"
-        },
-        {
           "code": "NL:Q:58650160",
           "name": "Spanningsveld",
           "town": "Almere Stad",
@@ -144807,6 +144835,20 @@
           "wheelchairAccessible": true,
           "visuallyAccessible": false,
           "compassDirection": 101,
+          "mutationDate": "2019-03-14",
+          "concessionProvider": "ALM"
+        },
+        {
+          "code": "NL:Q:58650170",
+          "name": "Spanningsveld",
+          "town": "Almere Stad",
+          "street": "OPENBAAR VERVOERBAAN",
+          "lat": 52.356442,
+          "lon": 5.201062,
+          "shelter": true,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 282,
           "mutationDate": "2019-03-14",
           "concessionProvider": "ALM"
         },
@@ -144863,6 +144905,20 @@
           "wheelchairAccessible": true,
           "visuallyAccessible": false,
           "compassDirection": 154,
+          "mutationDate": "2019-03-14",
+          "concessionProvider": "ALM"
+        },
+        {
+          "code": "NL:Q:58655120",
+          "name": "Station Centrum",
+          "town": "Almere Stad",
+          "street": "Busplein",
+          "lat": 52.375584,
+          "lon": 5.217708,
+          "shelter": true,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 55,
           "mutationDate": "2019-03-14",
           "concessionProvider": "ALM"
         },
@@ -145087,20 +145143,6 @@
           "wheelchairAccessible": true,
           "visuallyAccessible": false,
           "compassDirection": 309,
-          "mutationDate": "2019-03-14",
-          "concessionProvider": "ALM"
-        },
-        {
-          "code": "NL:Q:58655120",
-          "name": "Station Centrum",
-          "town": "Almere Stad",
-          "street": "Busplein",
-          "lat": 52.375584,
-          "lon": 5.217708,
-          "shelter": true,
-          "wheelchairAccessible": true,
-          "visuallyAccessible": false,
-          "compassDirection": 55,
           "mutationDate": "2019-03-14",
           "concessionProvider": "ALM"
         },
@@ -224098,7 +224140,7 @@
       "website": "http://www.amsterdam.nl",
       "phone": "14 020",
       "totalBusQuays": 1105,
-      "inaccessibleCount": 487,
+      "inaccessibleCount": 490,
       "stops": [
         {
           "code": "NL:Q:57142250",
@@ -226201,6 +226243,20 @@
           "concessionProvider": "VRA"
         },
         {
+          "code": "NL:Q:30004006",
+          "name": "Henk Sneevlietweg",
+          "town": "Amsterdam",
+          "street": "Henk Sneevlietweg",
+          "lat": 52.345774,
+          "lon": 4.83312,
+          "shelter": true,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 277,
+          "mutationDate": "2020-05-24",
+          "concessionProvider": "VRA"
+        },
+        {
           "code": "NL:Q:57252640",
           "name": "Hessenbergweg",
           "town": "Amsterdam",
@@ -227265,6 +227321,20 @@
           "concessionProvider": "VRA"
         },
         {
+          "code": "NL:Q:30004092",
+          "name": "Maassluisstraat",
+          "town": "Amsterdam",
+          "street": "Vlaardingenlaan",
+          "lat": 52.34693,
+          "lon": 4.840209,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 96,
+          "mutationDate": null,
+          "concessionProvider": "VRA"
+        },
+        {
           "code": "NL:Q:30004099",
           "name": "Maassluisstraat",
           "town": "Amsterdam",
@@ -228200,6 +228270,20 @@
           "visuallyAccessible": false,
           "compassDirection": 119,
           "mutationDate": "2020-05-24",
+          "concessionProvider": "VRA"
+        },
+        {
+          "code": "NL:Q:57220003",
+          "name": "Radarweg West",
+          "town": "Amsterdam",
+          "street": "Radarweg",
+          "lat": 52.389543,
+          "lon": 4.835921,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 180,
+          "mutationDate": null,
           "concessionProvider": "VRA"
         },
         {
@@ -336827,22 +336911,8 @@
       "website": "http://www.krimpenaandenijssel.nl",
       "phone": "14 0180",
       "totalBusQuays": 49,
-      "inaccessibleCount": 46,
+      "inaccessibleCount": 47,
       "stops": [
-        {
-          "code": "NL:Q:31003557",
-          "name": "Els",
-          "town": "Krimpen a/d Ijssel",
-          "street": "Vijverlaan",
-          "lat": 51.918465,
-          "lon": 4.619731,
-          "shelter": true,
-          "wheelchairAccessible": true,
-          "visuallyAccessible": false,
-          "compassDirection": 241,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "MRDH"
-        },
         {
           "code": "NL:Q:31006167",
           "name": "Els",
@@ -336854,6 +336924,20 @@
           "wheelchairAccessible": true,
           "visuallyAccessible": false,
           "compassDirection": 61,
+          "mutationDate": "2020-02-19",
+          "concessionProvider": "MRDH"
+        },
+        {
+          "code": "NL:Q:31003557",
+          "name": "Els",
+          "town": "Krimpen a/d Ijssel",
+          "street": "Vijverlaan",
+          "lat": 51.918465,
+          "lon": 4.619731,
+          "shelter": true,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 241,
           "mutationDate": "2020-02-19",
           "concessionProvider": "MRDH"
         },
@@ -336886,6 +336970,20 @@
           "concessionProvider": "MRDH"
         },
         {
+          "code": "NL:Q:31003555",
+          "name": "Fresia",
+          "town": "Krimpen a/d Ijssel",
+          "street": "Brinkweg",
+          "lat": 51.923295,
+          "lon": 4.623021,
+          "shelter": false,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 126,
+          "mutationDate": "2020-02-19",
+          "concessionProvider": "MRDH"
+        },
+        {
           "code": "NL:Q:31006165",
           "name": "Fresia",
           "town": "Krimpen a/d Ijssel",
@@ -336896,34 +336994,6 @@
           "wheelchairAccessible": true,
           "visuallyAccessible": false,
           "compassDirection": 315,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "MRDH"
-        },
-        {
-          "code": "NL:Q:31003555",
-          "name": "Fresia",
-          "town": "Krimpen a/d Ijssel",
-          "street": "Brinkweg",
-          "lat": 51.923295,
-          "lon": 4.623021,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 126,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "MRDH"
-        },
-        {
-          "code": "NL:Q:31003551",
-          "name": "Goudenregen",
-          "town": "Krimpen a/d Ijssel",
-          "street": "Nieuwe Tiendweg",
-          "lat": 51.919695,
-          "lon": 4.604606,
-          "shelter": true,
-          "wheelchairAccessible": true,
-          "visuallyAccessible": false,
-          "compassDirection": 61,
           "mutationDate": "2020-02-19",
           "concessionProvider": "MRDH"
         },
@@ -336942,6 +337012,20 @@
           "concessionProvider": "MRDH"
         },
         {
+          "code": "NL:Q:31003551",
+          "name": "Goudenregen",
+          "town": "Krimpen a/d Ijssel",
+          "street": "Nieuwe Tiendweg",
+          "lat": 51.919695,
+          "lon": 4.604606,
+          "shelter": true,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 61,
+          "mutationDate": "2020-02-19",
+          "concessionProvider": "MRDH"
+        },
+        {
           "code": "NL:Q:31006175",
           "name": "Hollandia",
           "town": "Krimpen a/d Ijssel",
@@ -336956,20 +337040,6 @@
           "concessionProvider": "MRDH"
         },
         {
-          "code": "NL:Q:31006153",
-          "name": "Koekoekstraat",
-          "town": "Krimpen a/d Ijssel",
-          "street": "Koekoekstraat",
-          "lat": 51.915824,
-          "lon": 4.593016,
-          "shelter": false,
-          "wheelchairAccessible": true,
-          "visuallyAccessible": false,
-          "compassDirection": 61,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "MRDH"
-        },
-        {
           "code": "NL:Q:31006154",
           "name": "Koekoekstraat",
           "town": "Krimpen a/d Ijssel",
@@ -336980,6 +337050,20 @@
           "wheelchairAccessible": true,
           "visuallyAccessible": false,
           "compassDirection": 220,
+          "mutationDate": "2020-02-19",
+          "concessionProvider": "MRDH"
+        },
+        {
+          "code": "NL:Q:31006153",
+          "name": "Koekoekstraat",
+          "town": "Krimpen a/d Ijssel",
+          "street": "Koekoekstraat",
+          "lat": 51.915824,
+          "lon": 4.593016,
+          "shelter": false,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 61,
           "mutationDate": "2020-02-19",
           "concessionProvider": "MRDH"
         },
@@ -337033,9 +337117,23 @@
           "lat": 51.919815,
           "lon": 4.599647,
           "shelter": true,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": true,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
           "compassDirection": 62,
+          "mutationDate": "2020-02-19",
+          "concessionProvider": "MRDH"
+        },
+        {
+          "code": "NL:Q:31006164",
+          "name": "Moderato",
+          "town": "Krimpen a/d Ijssel",
+          "street": "Nieuwe Tiendweg",
+          "lat": 51.920832,
+          "lon": 4.616187,
+          "shelter": true,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 266,
           "mutationDate": "2020-02-19",
           "concessionProvider": "MRDH"
         },
@@ -337054,16 +337152,16 @@
           "concessionProvider": "MRDH"
         },
         {
-          "code": "NL:Q:31006164",
-          "name": "Moderato",
+          "code": "NL:Q:31006166",
+          "name": "Narcis",
           "town": "Krimpen a/d Ijssel",
-          "street": "Nieuwe Tiendweg",
-          "lat": 51.920832,
-          "lon": 4.616187,
+          "street": "Lavendel",
+          "lat": 51.920791,
+          "lon": 4.622162,
           "shelter": true,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": true,
-          "compassDirection": 266,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 10,
           "mutationDate": "2020-02-19",
           "concessionProvider": "MRDH"
         },
@@ -337082,27 +337180,13 @@
           "concessionProvider": "MRDH"
         },
         {
-          "code": "NL:Q:31006166",
-          "name": "Narcis",
-          "town": "Krimpen a/d Ijssel",
-          "street": "Lavendel",
-          "lat": 51.920791,
-          "lon": 4.622162,
-          "shelter": true,
-          "wheelchairAccessible": true,
-          "visuallyAccessible": false,
-          "compassDirection": 10,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "MRDH"
-        },
-        {
           "code": "NL:Q:31006156",
           "name": "Nieuwe Vliet",
           "town": "Krimpen a/d Ijssel",
           "street": "Middenwetering",
           "lat": 51.917559,
           "lon": 4.595631,
-          "shelter": false,
+          "shelter": true,
           "wheelchairAccessible": true,
           "visuallyAccessible": false,
           "compassDirection": 211,
@@ -337124,20 +337208,6 @@
           "concessionProvider": "MRDH"
         },
         {
-          "code": "NL:Q:31003552",
-          "name": "Olympiade",
-          "town": "Krimpen a/d Ijssel",
-          "street": "Nieuwe Tiendweg",
-          "lat": 51.920846,
-          "lon": 4.611447,
-          "shelter": true,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 95,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "MRDH"
-        },
-        {
           "code": "NL:Q:31006163",
           "name": "Olympiade",
           "town": "Krimpen a/d Ijssel",
@@ -337145,9 +337215,23 @@
           "lat": 51.921165,
           "lon": 4.60932,
           "shelter": true,
-          "wheelchairAccessible": false,
+          "wheelchairAccessible": true,
           "visuallyAccessible": false,
           "compassDirection": 96,
+          "mutationDate": "2020-02-19",
+          "concessionProvider": "MRDH"
+        },
+        {
+          "code": "NL:Q:31003552",
+          "name": "Olympiade",
+          "town": "Krimpen a/d Ijssel",
+          "street": "Nieuwe Tiendweg",
+          "lat": 51.920846,
+          "lon": 4.611447,
+          "shelter": true,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 95,
           "mutationDate": "2020-02-19",
           "concessionProvider": "MRDH"
         },
@@ -337158,7 +337242,7 @@
           "street": "Boerhaavelaan",
           "lat": 51.914217,
           "lon": 4.590632,
-          "shelter": false,
+          "shelter": true,
           "wheelchairAccessible": true,
           "visuallyAccessible": false,
           "compassDirection": 135,
@@ -337177,6 +337261,20 @@
           "visuallyAccessible": false,
           "compassDirection": 315,
           "mutationDate": null,
+          "concessionProvider": "MRDH"
+        },
+        {
+          "code": "NL:Q:31006171",
+          "name": "Sprietzeil",
+          "town": "Krimpen a/d Ijssel",
+          "street": "Nieuwe Tiendweg",
+          "lat": 51.922023,
+          "lon": 4.619495,
+          "shelter": true,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 220,
+          "mutationDate": "2020-02-19",
           "concessionProvider": "MRDH"
         },
         {
@@ -337250,20 +337348,6 @@
           "concessionProvider": "MRDH"
         },
         {
-          "code": "NL:Q:31003562",
-          "name": "Van Ostadelaan",
-          "town": "Krimpen a/d Ijssel",
-          "street": "Ouverturelaan",
-          "lat": 51.907909,
-          "lon": 4.598925,
-          "shelter": true,
-          "wheelchairAccessible": true,
-          "visuallyAccessible": false,
-          "compassDirection": 160,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "MRDH"
-        },
-        {
           "code": "NL:Q:31006157",
           "name": "Van Ostadelaan",
           "town": "Krimpen a/d Ijssel",
@@ -337274,6 +337358,20 @@
           "wheelchairAccessible": true,
           "visuallyAccessible": false,
           "compassDirection": 350,
+          "mutationDate": "2020-02-19",
+          "concessionProvider": "MRDH"
+        },
+        {
+          "code": "NL:Q:31003562",
+          "name": "Van Ostadelaan",
+          "town": "Krimpen a/d Ijssel",
+          "street": "Ouverturelaan",
+          "lat": 51.907909,
+          "lon": 4.598925,
+          "shelter": true,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 160,
           "mutationDate": "2020-02-19",
           "concessionProvider": "MRDH"
         },
@@ -337292,6 +337390,20 @@
           "concessionProvider": "MRDH"
         },
         {
+          "code": "NL:Q:31006169",
+          "name": "Vijverlaan",
+          "town": "Krimpen a/d Ijssel",
+          "street": "Vijverlaan",
+          "lat": 51.914247,
+          "lon": 4.61396,
+          "shelter": false,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 99,
+          "mutationDate": "2020-02-19",
+          "concessionProvider": "MRDH"
+        },
+        {
           "code": "NL:Q:31003559",
           "name": "Vijverlaan",
           "town": "Krimpen a/d Ijssel",
@@ -337299,23 +337411,9 @@
           "lat": 51.914275,
           "lon": 4.614075,
           "shelter": true,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 279,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "MRDH"
-        },
-        {
-          "code": "NL:Q:31006169",
-          "name": "Vijverlaan",
-          "town": "Krimpen a/d Ijssel",
-          "street": "Vijverlaan",
-          "lat": 51.914247,
-          "lon": 4.61396,
-          "shelter": true,
           "wheelchairAccessible": true,
           "visuallyAccessible": false,
-          "compassDirection": 99,
+          "compassDirection": 279,
           "mutationDate": "2020-02-19",
           "concessionProvider": "MRDH"
         },
@@ -337334,20 +337432,6 @@
           "concessionProvider": "MRDH"
         },
         {
-          "code": "NL:Q:31006168",
-          "name": "Zwanenkade",
-          "town": "Krimpen a/d Ijssel",
-          "street": "Vijverlaan",
-          "lat": 51.916507,
-          "lon": 4.617322,
-          "shelter": true,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 0,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "MRDH"
-        },
-        {
           "code": "NL:Q:31003558",
           "name": "Zwanenkade",
           "town": "Krimpen a/d Ijssel",
@@ -337362,16 +337446,16 @@
           "concessionProvider": "MRDH"
         },
         {
-          "code": "NL:Q:53220260",
-          "name": "De Korf",
-          "town": "Krimpen a/d IJssel",
-          "street": "Omloop",
-          "lat": 51.92296,
-          "lon": 4.608896,
-          "shelter": false,
+          "code": "NL:Q:31006168",
+          "name": "Zwanenkade",
+          "town": "Krimpen a/d Ijssel",
+          "street": "Vijverlaan",
+          "lat": 51.916507,
+          "lon": 4.617322,
+          "shelter": true,
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
-          "compassDirection": 123,
+          "compassDirection": 0,
           "mutationDate": "2020-02-19",
           "concessionProvider": "MRDH"
         },
@@ -337390,16 +337474,16 @@
           "concessionProvider": "MRDH"
         },
         {
-          "code": "NL:Q:53221040",
-          "name": "De Krom",
+          "code": "NL:Q:53220260",
+          "name": "De Korf",
           "town": "Krimpen a/d IJssel",
-          "street": "Lekdijk",
-          "lat": 51.908074,
-          "lon": 4.588779,
+          "street": "Omloop",
+          "lat": 51.92296,
+          "lon": 4.608896,
           "shelter": false,
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
-          "compassDirection": 287,
+          "compassDirection": 123,
           "mutationDate": "2020-02-19",
           "concessionProvider": "MRDH"
         },
@@ -337414,6 +337498,20 @@
           "wheelchairAccessible": true,
           "visuallyAccessible": false,
           "compassDirection": 115,
+          "mutationDate": "2020-02-19",
+          "concessionProvider": "MRDH"
+        },
+        {
+          "code": "NL:Q:53221040",
+          "name": "De Krom",
+          "town": "Krimpen a/d IJssel",
+          "street": "Lekdijk",
+          "lat": 51.908074,
+          "lon": 4.588779,
+          "shelter": false,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 287,
           "mutationDate": "2020-02-19",
           "concessionProvider": "MRDH"
         },

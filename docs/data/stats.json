@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-02T06:20:38.078Z",
+  "generated": "2026-12-03T06:20:51.933Z",
   "totals": {
-    "totalBusQuays": 42407,
-    "inaccessibleBusQuays": 28141,
+    "totalBusQuays": 42413,
+    "inaccessibleBusQuays": 28145,
     "inaccessiblePct": 66,
-    "wheelchairInaccessible": 20250,
+    "wheelchairInaccessible": 20255,
     "wheelchairPct": 48,
-    "visuallyInaccessible": 26483,
+    "visuallyInaccessible": 26488,
     "visualPct": 62
   },
   "worstGemeentes": [
@@ -459,17 +459,6 @@
       "noShelter": 65
     },
     {
-      "code": "P0028",
-      "name": "Provincie Zuid-Holland",
-      "type": "provincie",
-      "total": 388,
-      "inaccessible": 293,
-      "pct": 76,
-      "wheelchair": 149,
-      "visual": 288,
-      "noShelter": 79
-    },
-    {
       "code": "P0026",
       "name": "Provincie Utrecht",
       "type": "provincie",
@@ -481,15 +470,26 @@
       "noShelter": 141
     },
     {
+      "code": "P0028",
+      "name": "Provincie Zuid-Holland",
+      "type": "provincie",
+      "total": 388,
+      "inaccessible": 291,
+      "pct": 75,
+      "wheelchair": 148,
+      "visual": 286,
+      "noShelter": 79
+    },
+    {
       "code": "P0025",
       "name": "Provincie Gelderland",
       "type": "provincie",
-      "total": 721,
-      "inaccessible": 533,
+      "total": 722,
+      "inaccessible": 534,
       "pct": 74,
-      "wheelchair": 323,
-      "visual": 505,
-      "noShelter": 316
+      "wheelchair": 324,
+      "visual": 506,
+      "noShelter": 317
     },
     {
       "code": "P0029",
@@ -619,20 +619,20 @@
     {
       "type": "gemeente",
       "label": "Gemeente",
-      "total": 37186,
-      "inaccessible": 24236,
+      "total": 37191,
+      "inaccessible": 24241,
       "pct": 65,
-      "wheelchair": 17352,
-      "visual": 22781
+      "wheelchair": 17357,
+      "visual": 22787
     },
     {
       "type": "provincie",
       "label": "Provincie",
-      "total": 4247,
-      "inaccessible": 3052,
+      "total": 4248,
+      "inaccessible": 3051,
       "pct": 72,
       "wheelchair": 2121,
-      "visual": 2868
+      "visual": 2867
     },
     {
       "type": "waterschap",

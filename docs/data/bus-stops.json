@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-05T06:14:00.881Z",
+  "generated": "2026-12-06T06:14:07.273Z",
   "totals": {
     "totalBusQuays": 42420,
-    "inaccessibleBusQuays": 28141,
+    "inaccessibleBusQuays": 28144,
     "authorities": 383
   },
   "authorities": {
@@ -2776,7 +2776,7 @@
       "website": "http://www.oosterhout.nl",
       "phone": "14 0162",
       "totalBusQuays": 98,
-      "inaccessibleCount": 47,
+      "inaccessibleCount": 50,
       "stops": [
         {
           "code": "NL:Q:72190190",
@@ -3199,6 +3199,20 @@
           "concessionProvider": "PNB"
         },
         {
+          "code": "NL:Q:73250660",
+          "name": "Landkaartje",
+          "town": "Oosterhout",
+          "street": "Landkaartje",
+          "lat": 51.645506,
+          "lon": 4.823175,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 102,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
           "code": "NL:Q:73250880",
           "name": "Logistiekweg",
           "town": "Oosterhout",
@@ -3244,13 +3258,13 @@
           "code": "NL:Q:73251791",
           "name": "Max Havelaardreef",
           "town": "Oosterhout",
-          "street": "Het Goorke",
-          "lat": 51.654391,
-          "lon": 4.840196,
+          "street": "Max Havelaardreef",
+          "lat": 51.654914,
+          "lon": 4.84094,
           "shelter": false,
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
-          "compassDirection": 76,
+          "compassDirection": 355,
           "mutationDate": null,
           "concessionProvider": "PNB"
         },
@@ -3377,6 +3391,34 @@
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
           "compassDirection": 268,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:73250710",
+          "name": "Vlinderlaan",
+          "town": "Oosterhout",
+          "street": "Vlinderlaan",
+          "lat": 51.644298,
+          "lon": 4.826208,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 175,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:73250720",
+          "name": "Vlinderlaan",
+          "town": "Oosterhout",
+          "street": "Vlinderlaan",
+          "lat": 51.644297,
+          "lon": 4.826371,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 1,
           "mutationDate": null,
           "concessionProvider": "PNB"
         },
@@ -16184,34 +16226,6 @@
           "concessionProvider": "OVS"
         },
         {
-          "code": "NL:Q:25430050",
-          "name": "Natuurbad Seveningen",
-          "town": "Kampereiland",
-          "street": "Frieseweg",
-          "lat": 52.57014,
-          "lon": 5.911214,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 300,
-          "mutationDate": "2019-03-01",
-          "concessionProvider": "OVS"
-        },
-        {
-          "code": "NL:Q:47332800",
-          "name": "Natuurbad Seveningen",
-          "town": "Kampereiland",
-          "street": "Frieseweg",
-          "lat": 52.569526,
-          "lon": 5.911945,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 119,
-          "mutationDate": "2006-01-01",
-          "concessionProvider": "OVS"
-        },
-        {
           "code": "NL:Q:25430150",
           "name": "Nesweg",
           "town": "Kampereiland",
@@ -16265,6 +16279,34 @@
           "visuallyAccessible": false,
           "compassDirection": 290,
           "mutationDate": "2019-03-01",
+          "concessionProvider": "OVS"
+        },
+        {
+          "code": "NL:Q:25430050",
+          "name": "Seveningen",
+          "town": "Kampereiland",
+          "street": "Frieseweg",
+          "lat": 52.57014,
+          "lon": 5.911214,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 300,
+          "mutationDate": "2019-03-01",
+          "concessionProvider": "OVS"
+        },
+        {
+          "code": "NL:Q:47332800",
+          "name": "Seveningen",
+          "town": "Kampereiland",
+          "street": "Frieseweg",
+          "lat": 52.569526,
+          "lon": 5.911945,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 119,
+          "mutationDate": "2006-01-01",
           "concessionProvider": "OVS"
         },
         {
@@ -17346,6 +17388,20 @@
           "concessionProvider": "OVS"
         },
         {
+          "code": "NL:Q:16780180",
+          "name": "Bosmansweg",
+          "town": "Nieuwleusen",
+          "street": "Westeinde",
+          "lat": 52.571023,
+          "lon": 6.285849,
+          "shelter": true,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 253,
+          "mutationDate": "2020-02-19",
+          "concessionProvider": "OVS"
+        },
+        {
           "code": "NL:Q:16780170",
           "name": "Bouwhuisweg",
           "town": "Nieuwleusen",
@@ -17511,20 +17567,6 @@
           "visuallyAccessible": false,
           "compassDirection": 265,
           "mutationDate": "2019-03-01",
-          "concessionProvider": "OVS"
-        },
-        {
-          "code": "NL:Q:16780180",
-          "name": "Westeinde",
-          "town": "Nieuwleusen",
-          "street": "Westeinde",
-          "lat": 52.571023,
-          "lon": 6.285849,
-          "shelter": true,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 253,
-          "mutationDate": "2020-02-19",
           "concessionProvider": "OVS"
         },
         {
@@ -149884,22 +149926,8 @@
           "concessionProvider": "OVGD"
         },
         {
-          "code": "NL:Q:17290020",
-          "name": "Riegshoogtendijk",
-          "town": "Kerkenveld",
-          "street": "Riegshoogtendijk",
-          "lat": 52.677486,
-          "lon": 6.531154,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 7,
-          "mutationDate": "2018-08-15",
-          "concessionProvider": "OVGD"
-        },
-        {
           "code": "NL:Q:17290010",
-          "name": "Riegshoogtendijk",
+          "name": "Riegshoogtendijk 194",
           "town": "Kerkenveld",
           "street": "Riegshoogtendijk",
           "lat": 52.676705,
@@ -149912,8 +149940,22 @@
           "concessionProvider": "OVGD"
         },
         {
+          "code": "NL:Q:17290020",
+          "name": "Riegshoogtendijk 194",
+          "town": "Kerkenveld",
+          "street": "Riegshoogtendijk",
+          "lat": 52.677486,
+          "lon": 6.531154,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 7,
+          "mutationDate": "2018-08-15",
+          "concessionProvider": "OVGD"
+        },
+        {
           "code": "NL:Q:17290070",
-          "name": "Riegshoogtendijk 3",
+          "name": "Riegshoogtendijk 220",
           "town": "Kerkenveld",
           "street": "Riegshoogtendijk",
           "lat": 52.659065,
@@ -149927,7 +149969,7 @@
         },
         {
           "code": "NL:Q:17290080",
-          "name": "Riegshoogtendijk 3",
+          "name": "Riegshoogtendijk 220",
           "town": "Kerkenveld",
           "street": "Riegshoogtendijk",
           "lat": 52.65928,
@@ -271667,34 +271709,6 @@
           "concessionProvider": "GLD"
         },
         {
-          "code": "NL:Q:40551158",
-          "name": "Politiebureau",
-          "town": "Apeldoorn",
-          "street": "Vosselmanstraat",
-          "lat": 52.215845,
-          "lon": 5.954114,
-          "shelter": true,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": true,
-          "compassDirection": 152,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "GLD"
-        },
-        {
-          "code": "NL:Q:40551159",
-          "name": "Politiebureau",
-          "town": "Apeldoorn",
-          "street": "Vosselmanstraat",
-          "lat": 52.215592,
-          "lon": 5.954359,
-          "shelter": true,
-          "wheelchairAccessible": true,
-          "visuallyAccessible": false,
-          "compassDirection": 333,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "GLD"
-        },
-        {
           "code": "NL:Q:40551303",
           "name": "Prinsenweide",
           "town": "Apeldoorn",
@@ -272293,6 +272307,34 @@
           "wheelchairAccessible": true,
           "visuallyAccessible": false,
           "compassDirection": 274,
+          "mutationDate": "2020-02-19",
+          "concessionProvider": "GLD"
+        },
+        {
+          "code": "NL:Q:40551158",
+          "name": "Vosselmanstraat",
+          "town": "Apeldoorn",
+          "street": "Vosselmanstraat",
+          "lat": 52.215845,
+          "lon": 5.954114,
+          "shelter": true,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": true,
+          "compassDirection": 152,
+          "mutationDate": "2020-02-19",
+          "concessionProvider": "GLD"
+        },
+        {
+          "code": "NL:Q:40551159",
+          "name": "Vosselmanstraat",
+          "town": "Apeldoorn",
+          "street": "Vosselmanstraat",
+          "lat": 52.215592,
+          "lon": 5.954359,
+          "shelter": true,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 333,
           "mutationDate": "2020-02-19",
           "concessionProvider": "GLD"
         },
@@ -279970,34 +280012,6 @@
           "concessionProvider": "OVS"
         },
         {
-          "code": "NL:Q:46008220",
-          "name": "Bachplein",
-          "town": "Zwolle",
-          "street": "Mozartlaan",
-          "lat": 52.525861,
-          "lon": 6.082283,
-          "shelter": true,
-          "wheelchairAccessible": true,
-          "visuallyAccessible": false,
-          "compassDirection": 167,
-          "mutationDate": "2019-03-14",
-          "concessionProvider": "OVS"
-        },
-        {
-          "code": "NL:Q:46008180",
-          "name": "Bachplein",
-          "town": "Zwolle",
-          "street": "Bachlaan",
-          "lat": 52.526332,
-          "lon": 6.081672,
-          "shelter": false,
-          "wheelchairAccessible": true,
-          "visuallyAccessible": false,
-          "compassDirection": 279,
-          "mutationDate": "2019-03-14",
-          "concessionProvider": "OVS"
-        },
-        {
           "code": "NL:Q:25770230",
           "name": "Bandijklaan",
           "town": "Zwolle",
@@ -280023,34 +280037,6 @@
           "visuallyAccessible": false,
           "compassDirection": 55,
           "mutationDate": "2019-03-14",
-          "concessionProvider": "OVS"
-        },
-        {
-          "code": "NL:Q:46120060",
-          "name": "Bedrijvenpark Hessenpoort",
-          "town": "Zwolle",
-          "street": "Bentheimstraat",
-          "lat": 52.530704,
-          "lon": 6.167703,
-          "shelter": false,
-          "wheelchairAccessible": true,
-          "visuallyAccessible": false,
-          "compassDirection": 98,
-          "mutationDate": "2006-01-01",
-          "concessionProvider": "OVS"
-        },
-        {
-          "code": "NL:Q:46120050",
-          "name": "Bedrijvenpark Hessenpoort",
-          "town": "Zwolle",
-          "street": "Bentheimstraat",
-          "lat": 52.530813,
-          "lon": 6.167543,
-          "shelter": true,
-          "wheelchairAccessible": true,
-          "visuallyAccessible": false,
-          "compassDirection": 279,
-          "mutationDate": "2006-01-01",
           "concessionProvider": "OVS"
         },
         {
@@ -280586,34 +280572,6 @@
           "concessionProvider": "OVS"
         },
         {
-          "code": "NL:Q:46000430",
-          "name": "Hollewandsweg",
-          "town": "Zwolle",
-          "street": "Hollewandsweg",
-          "lat": 52.48287,
-          "lon": 6.116559,
-          "shelter": true,
-          "wheelchairAccessible": true,
-          "visuallyAccessible": false,
-          "compassDirection": 83,
-          "mutationDate": "2006-01-01",
-          "concessionProvider": "OVS"
-        },
-        {
-          "code": "NL:Q:46000440",
-          "name": "Hollewandsweg",
-          "town": "Zwolle",
-          "street": "Nieuwe Deventerweg",
-          "lat": 52.482964,
-          "lon": 6.116483,
-          "shelter": false,
-          "wheelchairAccessible": true,
-          "visuallyAccessible": false,
-          "compassDirection": 275,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "OVS"
-        },
-        {
           "code": "NL:Q:46005910",
           "name": "Hunzelaan",
           "town": "Zwolle",
@@ -280838,6 +280796,34 @@
           "concessionProvider": "OVS"
         },
         {
+          "code": "NL:Q:46120060",
+          "name": "Lingenstraat",
+          "town": "Zwolle",
+          "street": "Bentheimstraat",
+          "lat": 52.530704,
+          "lon": 6.167703,
+          "shelter": false,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 98,
+          "mutationDate": "2006-01-01",
+          "concessionProvider": "OVS"
+        },
+        {
+          "code": "NL:Q:46120050",
+          "name": "Lingenstraat",
+          "town": "Zwolle",
+          "street": "Bentheimstraat",
+          "lat": 52.530813,
+          "lon": 6.167543,
+          "shelter": true,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 279,
+          "mutationDate": "2006-01-01",
+          "concessionProvider": "OVS"
+        },
+        {
           "code": "NL:Q:46001110",
           "name": "Maaslaan",
           "town": "Zwolle",
@@ -280936,34 +280922,6 @@
           "concessionProvider": "OVS"
         },
         {
-          "code": "NL:Q:47908350",
-          "name": "Nieuwe Deventerweg",
-          "town": "Zwolle",
-          "street": "Nieuwe Deventerweg",
-          "lat": 52.49003,
-          "lon": 6.108929,
-          "shelter": true,
-          "wheelchairAccessible": true,
-          "visuallyAccessible": false,
-          "compassDirection": 310,
-          "mutationDate": "2019-03-14",
-          "concessionProvider": "OVS"
-        },
-        {
-          "code": "NL:Q:46004790",
-          "name": "Nieuwe Deventerweg",
-          "town": "Zwolle",
-          "street": "Nieuwe Deventerweg",
-          "lat": 52.489949,
-          "lon": 6.108972,
-          "shelter": false,
-          "wheelchairAccessible": true,
-          "visuallyAccessible": false,
-          "compassDirection": 130,
-          "mutationDate": "2006-01-01",
-          "concessionProvider": "OVS"
-        },
-        {
           "code": "NL:Q:46100180",
           "name": "Nijenhuislaan",
           "town": "Zwolle",
@@ -280988,34 +280946,6 @@
           "wheelchairAccessible": true,
           "visuallyAccessible": false,
           "compassDirection": 74,
-          "mutationDate": "2019-03-14",
-          "concessionProvider": "OVS"
-        },
-        {
-          "code": "NL:Q:46000810",
-          "name": "Nw. Deventerw./Ittersumall.",
-          "town": "Zwolle",
-          "street": "Nieuwe Deventerweg",
-          "lat": 52.491831,
-          "lon": 6.106912,
-          "shelter": false,
-          "wheelchairAccessible": true,
-          "visuallyAccessible": false,
-          "compassDirection": 155,
-          "mutationDate": "2006-01-01",
-          "concessionProvider": "OVS"
-        },
-        {
-          "code": "NL:Q:46000820",
-          "name": "Nw. Deventerw./Ittersumall.",
-          "town": "Zwolle",
-          "street": "Nieuwe Deventerweg",
-          "lat": 52.491351,
-          "lon": 6.107375,
-          "shelter": true,
-          "wheelchairAccessible": true,
-          "visuallyAccessible": false,
-          "compassDirection": 311,
           "mutationDate": "2019-03-14",
           "concessionProvider": "OVS"
         },
@@ -281045,6 +280975,34 @@
           "visuallyAccessible": true,
           "compassDirection": 321,
           "mutationDate": "2020-02-19",
+          "concessionProvider": "OVS"
+        },
+        {
+          "code": "NL:Q:46000810",
+          "name": "Oldermannenlaan",
+          "town": "Zwolle",
+          "street": "Nieuwe Deventerweg",
+          "lat": 52.491831,
+          "lon": 6.106912,
+          "shelter": false,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 155,
+          "mutationDate": "2006-01-01",
+          "concessionProvider": "OVS"
+        },
+        {
+          "code": "NL:Q:46000820",
+          "name": "Oldermannenlaan",
+          "town": "Zwolle",
+          "street": "Nieuwe Deventerweg",
+          "lat": 52.491351,
+          "lon": 6.107375,
+          "shelter": true,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 311,
+          "mutationDate": "2019-03-14",
           "concessionProvider": "OVS"
         },
         {
@@ -281115,6 +281073,34 @@
           "visuallyAccessible": false,
           "compassDirection": 20,
           "mutationDate": null,
+          "concessionProvider": "OVS"
+        },
+        {
+          "code": "NL:Q:46000440",
+          "name": "Radenlaan",
+          "town": "Zwolle",
+          "street": "Nieuwe Deventerweg",
+          "lat": 52.482964,
+          "lon": 6.116483,
+          "shelter": false,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 275,
+          "mutationDate": "2020-02-19",
+          "concessionProvider": "OVS"
+        },
+        {
+          "code": "NL:Q:46000430",
+          "name": "Radenlaan",
+          "town": "Zwolle",
+          "street": "Hollewandsweg",
+          "lat": 52.48287,
+          "lon": 6.116559,
+          "shelter": true,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 83,
+          "mutationDate": "2006-01-01",
           "concessionProvider": "OVS"
         },
         {
@@ -281552,6 +281538,34 @@
           "concessionProvider": "OVS"
         },
         {
+          "code": "NL:Q:47908350",
+          "name": "Thorbeckelaan",
+          "town": "Zwolle",
+          "street": "Nieuwe Deventerweg",
+          "lat": 52.49003,
+          "lon": 6.108929,
+          "shelter": true,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 310,
+          "mutationDate": "2019-03-14",
+          "concessionProvider": "OVS"
+        },
+        {
+          "code": "NL:Q:46004790",
+          "name": "Thorbeckelaan",
+          "town": "Zwolle",
+          "street": "Nieuwe Deventerweg",
+          "lat": 52.489949,
+          "lon": 6.108972,
+          "shelter": false,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 130,
+          "mutationDate": "2006-01-01",
+          "concessionProvider": "OVS"
+        },
+        {
           "code": "NL:Q:46000860",
           "name": "Troelstralaan",
           "town": "Zwolle",
@@ -281689,6 +281703,34 @@
           "visuallyAccessible": false,
           "compassDirection": 321,
           "mutationDate": "2014-12-14",
+          "concessionProvider": "OVS"
+        },
+        {
+          "code": "NL:Q:46008180",
+          "name": "Wkc Holtenbroek",
+          "town": "Zwolle",
+          "street": "Bachlaan",
+          "lat": 52.526332,
+          "lon": 6.081672,
+          "shelter": false,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 279,
+          "mutationDate": "2019-03-14",
+          "concessionProvider": "OVS"
+        },
+        {
+          "code": "NL:Q:46008220",
+          "name": "Wkc Holtenbroek",
+          "town": "Zwolle",
+          "street": "Mozartlaan",
+          "lat": 52.525861,
+          "lon": 6.082283,
+          "shelter": true,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 167,
+          "mutationDate": "2019-03-14",
           "concessionProvider": "OVS"
         },
         {
@@ -288561,22 +288603,8 @@
           "concessionProvider": "OVS"
         },
         {
-          "code": "NL:Q:46291002",
-          "name": "Broekdijk",
-          "town": "Brucht",
-          "street": "Bruchterbeekweg",
-          "lat": 52.551254,
-          "lon": 6.624074,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 295,
-          "mutationDate": "2019-03-14",
-          "concessionProvider": "OVS"
-        },
-        {
           "code": "NL:Q:46291001",
-          "name": "Broekdijk",
+          "name": "Bruchterbeek",
           "town": "Brucht",
           "street": "Bruchterbeekweg",
           "lat": 52.551254,
@@ -288585,6 +288613,20 @@
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
           "compassDirection": 110,
+          "mutationDate": "2019-03-14",
+          "concessionProvider": "OVS"
+        },
+        {
+          "code": "NL:Q:46291002",
+          "name": "Bruchterbeek",
+          "town": "Brucht",
+          "street": "Bruchterbeekweg",
+          "lat": 52.551254,
+          "lon": 6.624074,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 295,
           "mutationDate": "2019-03-14",
           "concessionProvider": "OVS"
         },
@@ -288730,7 +288772,7 @@
         },
         {
           "code": "NL:Q:19180350",
-          "name": "Marsstraat",
+          "name": "Marsstraat/Zuiderkruis",
           "town": "De Krim",
           "street": "Marsstraat",
           "lat": 52.64886,
@@ -289906,7 +289948,7 @@
         },
         {
           "code": "NL:Q:43640250",
-          "name": "Haarmolen",
+          "name": "Blanckvoortallee",
           "town": "Heemserveen",
           "street": "Haardijk",
           "lat": 52.577355,
@@ -290465,34 +290507,6 @@
           "concessionProvider": "OVS"
         },
         {
-          "code": "NL:Q:43990250",
-          "name": "Rheezerkamp/Overweg",
-          "town": "Rheeze",
-          "street": "Rheezerweg",
-          "lat": 52.535897,
-          "lon": 6.569534,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 245,
-          "mutationDate": "2006-01-01",
-          "concessionProvider": "OVS"
-        },
-        {
-          "code": "NL:Q:43990260",
-          "name": "Rheezerkamp/Overweg",
-          "town": "Rheeze",
-          "street": "Rheezerweg",
-          "lat": 52.535868,
-          "lon": 6.569648,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 56,
-          "mutationDate": "2006-01-01",
-          "concessionProvider": "OVS"
-        },
-        {
           "code": "NL:Q:43990270",
           "name": "Ringweg",
           "town": "Rheeze",
@@ -290517,6 +290531,34 @@
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
           "compassDirection": 275,
+          "mutationDate": "2006-01-01",
+          "concessionProvider": "OVS"
+        },
+        {
+          "code": "NL:Q:43990260",
+          "name": "Vechtvallei/Klashorst",
+          "town": "Rheeze",
+          "street": "Rheezerweg",
+          "lat": 52.535868,
+          "lon": 6.569648,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 56,
+          "mutationDate": "2006-01-01",
+          "concessionProvider": "OVS"
+        },
+        {
+          "code": "NL:Q:43990250",
+          "name": "Vechtvallei/Klashorst",
+          "town": "Rheeze",
+          "street": "Rheezerweg",
+          "lat": 52.535897,
+          "lon": 6.569534,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 245,
           "mutationDate": "2006-01-01",
           "concessionProvider": "OVS"
         },
@@ -290546,6 +290588,34 @@
           "visuallyAccessible": false,
           "compassDirection": 225,
           "mutationDate": "2006-01-01",
+          "concessionProvider": "OVS"
+        },
+        {
+          "code": "NL:Q:19380070",
+          "name": "Anton Geerdesplein",
+          "town": "Slagharen",
+          "street": "Anton Geerdesplein",
+          "lat": 52.62891,
+          "lon": 6.552581,
+          "shelter": true,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 127,
+          "mutationDate": "2019-03-14",
+          "concessionProvider": "OVS"
+        },
+        {
+          "code": "NL:Q:19380080",
+          "name": "Anton Geerdesplein",
+          "town": "Slagharen",
+          "street": "Anton Geerdesplein",
+          "lat": 52.628975,
+          "lon": 6.552674,
+          "shelter": true,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 302,
+          "mutationDate": "2019-03-14",
           "concessionProvider": "OVS"
         },
         {
@@ -290657,34 +290727,6 @@
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
           "compassDirection": 307,
-          "mutationDate": "2019-03-14",
-          "concessionProvider": "OVS"
-        },
-        {
-          "code": "NL:Q:19380080",
-          "name": "Vergouwlaan",
-          "town": "Slagharen",
-          "street": "Anton Geerdesplein",
-          "lat": 52.628975,
-          "lon": 6.552674,
-          "shelter": true,
-          "wheelchairAccessible": true,
-          "visuallyAccessible": false,
-          "compassDirection": 302,
-          "mutationDate": "2019-03-14",
-          "concessionProvider": "OVS"
-        },
-        {
-          "code": "NL:Q:19380070",
-          "name": "Vergouwlaan",
-          "town": "Slagharen",
-          "street": "Anton Geerdesplein",
-          "lat": 52.62891,
-          "lon": 6.552581,
-          "shelter": true,
-          "wheelchairAccessible": true,
-          "visuallyAccessible": false,
-          "compassDirection": 127,
           "mutationDate": "2019-03-14",
           "concessionProvider": "OVS"
         },
@@ -290952,6 +290994,34 @@
           "concessionProvider": "OVS"
         },
         {
+          "code": "NL:Q:46300200",
+          "name": "Korenbloem",
+          "town": "Heino",
+          "street": "Raalterdwarsweg",
+          "lat": 52.429103,
+          "lon": 6.242414,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 89,
+          "mutationDate": "2020-02-19",
+          "concessionProvider": "OVS"
+        },
+        {
+          "code": "NL:Q:46300250",
+          "name": "Korenbloem",
+          "town": "Heino",
+          "street": "Raalterstraat",
+          "lat": 52.430098,
+          "lon": 6.240301,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 319,
+          "mutationDate": "2020-02-19",
+          "concessionProvider": "OVS"
+        },
+        {
           "code": "NL:Q:46300390",
           "name": "Marktplein",
           "town": "Heino",
@@ -291075,34 +291145,6 @@
           "visuallyAccessible": false,
           "compassDirection": 126,
           "mutationDate": "2006-01-01",
-          "concessionProvider": "OVS"
-        },
-        {
-          "code": "NL:Q:46300200",
-          "name": "Wolfkamp",
-          "town": "Heino",
-          "street": "Raalterdwarsweg",
-          "lat": 52.429103,
-          "lon": 6.242414,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 89,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "OVS"
-        },
-        {
-          "code": "NL:Q:46300250",
-          "name": "Wolfkamp",
-          "town": "Heino",
-          "street": "Raalterstraat",
-          "lat": 52.430098,
-          "lon": 6.240301,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 319,
-          "mutationDate": "2020-02-19",
           "concessionProvider": "OVS"
         },
         {
@@ -295630,12 +295672,12 @@
           "concessionProvider": "OVS"
         },
         {
-          "code": "NL:Q:43990535",
-          "name": "Campings",
+          "code": "NL:Q:43990540",
+          "name": "Beerzerweg",
           "town": "Beerze",
           "street": "Beerzerweg",
-          "lat": 52.510951,
-          "lon": 6.544853,
+          "lat": 52.509905,
+          "lon": 6.56156,
           "shelter": false,
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
@@ -295644,12 +295686,12 @@
           "concessionProvider": "OVS"
         },
         {
-          "code": "NL:Q:43990540",
-          "name": "Oude Beerzerweg",
+          "code": "NL:Q:43990535",
+          "name": "Campings",
           "town": "Beerze",
           "street": "Beerzerweg",
-          "lat": 52.509905,
-          "lon": 6.56156,
+          "lat": 52.510951,
+          "lon": 6.544853,
           "shelter": false,
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
@@ -296831,34 +296873,6 @@
           "concessionProvider": "FLV"
         },
         {
-          "code": "NL:Q:49430110",
-          "name": "Manege",
-          "town": "Dronten",
-          "street": "De Zuid",
-          "lat": 52.512513,
-          "lon": 5.716156,
-          "shelter": true,
-          "wheelchairAccessible": true,
-          "visuallyAccessible": false,
-          "compassDirection": 211,
-          "mutationDate": "2019-03-14",
-          "concessionProvider": "FLV"
-        },
-        {
-          "code": "NL:Q:49430120",
-          "name": "Manege",
-          "town": "Dronten",
-          "street": "De Zuid",
-          "lat": 52.513069,
-          "lon": 5.71675,
-          "shelter": true,
-          "wheelchairAccessible": true,
-          "visuallyAccessible": false,
-          "compassDirection": 35,
-          "mutationDate": "2019-03-14",
-          "concessionProvider": "FLV"
-        },
-        {
           "code": "NL:Q:49430750",
           "name": "Meerpaal",
           "town": "Dronten",
@@ -297122,6 +297136,34 @@
           "visuallyAccessible": false,
           "compassDirection": 291,
           "mutationDate": null,
+          "concessionProvider": "FLV"
+        },
+        {
+          "code": "NL:Q:49430110",
+          "name": "Zuiderweide",
+          "town": "Dronten",
+          "street": "De Zuid",
+          "lat": 52.512513,
+          "lon": 5.716156,
+          "shelter": true,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 211,
+          "mutationDate": "2019-03-14",
+          "concessionProvider": "FLV"
+        },
+        {
+          "code": "NL:Q:49430120",
+          "name": "Zuiderweide",
+          "town": "Dronten",
+          "street": "De Zuid",
+          "lat": 52.513069,
+          "lon": 5.71675,
+          "shelter": true,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 35,
+          "mutationDate": "2019-03-14",
           "concessionProvider": "FLV"
         },
         {
@@ -299945,7 +299987,7 @@
         },
         {
           "code": "NL:Q:47641800",
-          "name": "Maagdenburg",
+          "name": "Maagdenburgstraat",
           "town": "Deventer",
           "street": "Solingenstraat",
           "lat": 52.241537,
@@ -300714,34 +300756,6 @@
           "concessionProvider": "OVS"
         },
         {
-          "code": "NL:Q:43779010",
-          "name": "Kerk",
-          "town": "Okkenbroek",
-          "street": "Oerdijk",
-          "lat": 52.29869,
-          "lon": 6.321505,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 232,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "OVS"
-        },
-        {
-          "code": "NL:Q:43779020",
-          "name": "Kerk",
-          "town": "Okkenbroek",
-          "street": "Oerdijk",
-          "lat": 52.298653,
-          "lon": 6.321674,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 47,
-          "mutationDate": null,
-          "concessionProvider": "OVS"
-        },
-        {
           "code": "NL:Q:43770160",
           "name": "Koerselmansweg",
           "town": "Okkenbroek",
@@ -300795,6 +300809,34 @@
           "visuallyAccessible": false,
           "compassDirection": 202,
           "mutationDate": "2006-01-01",
+          "concessionProvider": "OVS"
+        },
+        {
+          "code": "NL:Q:43779020",
+          "name": "Ons Centrum",
+          "town": "Okkenbroek",
+          "street": "Oerdijk",
+          "lat": 52.298653,
+          "lon": 6.321674,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 47,
+          "mutationDate": null,
+          "concessionProvider": "OVS"
+        },
+        {
+          "code": "NL:Q:43779010",
+          "name": "Ons Centrum",
+          "town": "Okkenbroek",
+          "street": "Oerdijk",
+          "lat": 52.29869,
+          "lon": 6.321505,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 232,
+          "mutationDate": "2020-02-19",
           "concessionProvider": "OVS"
         },
         {
@@ -324632,6 +324674,20 @@
           "concessionProvider": "FLV"
         },
         {
+          "code": "NL:Q:25000210",
+          "name": "Berkhoutlaan",
+          "town": "Emmeloord",
+          "street": "Nagelerweg",
+          "lat": 52.704875,
+          "lon": 5.75574,
+          "shelter": true,
+          "wheelchairAccessible": true,
+          "visuallyAccessible": false,
+          "compassDirection": 160,
+          "mutationDate": "2020-02-19",
+          "concessionProvider": "FLV"
+        },
+        {
           "code": "NL:Q:25130250",
           "name": "Bomenweg",
           "town": "Emmeloord",
@@ -325007,20 +325063,6 @@
           "visuallyAccessible": false,
           "compassDirection": 153,
           "mutationDate": "2019-03-14",
-          "concessionProvider": "FLV"
-        },
-        {
-          "code": "NL:Q:25000210",
-          "name": "Zuyderzee College",
-          "town": "Emmeloord",
-          "street": "Nagelerweg",
-          "lat": 52.704875,
-          "lon": 5.75574,
-          "shelter": true,
-          "wheelchairAccessible": true,
-          "visuallyAccessible": false,
-          "compassDirection": 160,
-          "mutationDate": "2020-02-19",
           "concessionProvider": "FLV"
         },
         {
@@ -328884,6 +328926,34 @@
           "concessionProvider": "GLD"
         },
         {
+          "code": "NL:Q:50630004",
+          "name": "Buntwal",
+          "town": "Nijkerkerveen",
+          "street": "Van Dijkhuizenstraat",
+          "lat": 52.198987,
+          "lon": 5.468252,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 180,
+          "mutationDate": "2020-02-19",
+          "concessionProvider": "GLD"
+        },
+        {
+          "code": "NL:Q:50630003",
+          "name": "Buntwal",
+          "town": "Nijkerkerveen",
+          "street": "Van Dijkhuizenstraat",
+          "lat": 52.199607,
+          "lon": 5.468838,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 40,
+          "mutationDate": "2020-02-19",
+          "concessionProvider": "GLD"
+        },
+        {
           "code": "NL:Q:50630010",
           "name": "D. Ruitenbeekstraat",
           "town": "Nijkerkerveen",
@@ -328993,34 +329063,6 @@
           "visuallyAccessible": false,
           "compassDirection": 286,
           "mutationDate": "2019-03-14",
-          "concessionProvider": "GLD"
-        },
-        {
-          "code": "NL:Q:50630004",
-          "name": "Van den Brandhof",
-          "town": "Nijkerkerveen",
-          "street": "Van Dijkhuizenstraat",
-          "lat": 52.198987,
-          "lon": 5.468252,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 180,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "GLD"
-        },
-        {
-          "code": "NL:Q:50630003",
-          "name": "Van den Brandhof",
-          "town": "Nijkerkerveen",
-          "street": "Van Dijkhuizenstraat",
-          "lat": 52.199607,
-          "lon": 5.468838,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 40,
-          "mutationDate": "2020-02-19",
           "concessionProvider": "GLD"
         }
       ]

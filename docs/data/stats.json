@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-07T06:22:01.024Z",
+  "generated": "2026-12-08T06:15:50.544Z",
   "totals": {
-    "totalBusQuays": 42420,
-    "inaccessibleBusQuays": 28144,
+    "totalBusQuays": 42419,
+    "inaccessibleBusQuays": 28140,
     "inaccessiblePct": 66,
     "wheelchairInaccessible": 20252,
     "wheelchairPct": 48,
-    "visuallyInaccessible": 26488,
+    "visuallyInaccessible": 26489,
     "visualPct": 62
   },
   "worstGemeentes": [
@@ -608,22 +608,22 @@
       "name": "Hollandse Delta",
       "type": "waterschap",
       "total": 130,
-      "inaccessible": 114,
-      "pct": 88,
-      "wheelchair": 104,
-      "visual": 114,
-      "noShelter": 94
+      "inaccessible": 118,
+      "pct": 91,
+      "wheelchair": 108,
+      "visual": 118,
+      "noShelter": 98
     }
   ],
   "authorityTypes": [
     {
       "type": "gemeente",
       "label": "Gemeente",
-      "total": 37196,
-      "inaccessible": 24238,
+      "total": 37195,
+      "inaccessible": 24230,
       "pct": 65,
-      "wheelchair": 17352,
-      "visual": 22785
+      "wheelchair": 17348,
+      "visual": 22782
     },
     {
       "type": "provincie",
@@ -638,10 +638,10 @@
       "type": "waterschap",
       "label": "Waterschap",
       "total": 677,
-      "inaccessible": 642,
+      "inaccessible": 646,
       "pct": 95,
-      "wheelchair": 626,
-      "visual": 635
+      "wheelchair": 630,
+      "visual": 639
     },
     {
       "type": "rijkswaterstaat",

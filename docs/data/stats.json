@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-18T06:13:56.133Z",
+  "generated": "2026-12-19T06:12:01.350Z",
   "totals": {
-    "totalBusQuays": 42546,
-    "inaccessibleBusQuays": 28223,
+    "totalBusQuays": 42539,
+    "inaccessibleBusQuays": 28204,
     "inaccessiblePct": 66,
-    "wheelchairInaccessible": 20343,
+    "wheelchairInaccessible": 20334,
     "wheelchairPct": 48,
-    "visuallyInaccessible": 26582,
+    "visuallyInaccessible": 26564,
     "visualPct": 62
   },
   "worstGemeentes": [
@@ -459,17 +459,6 @@
       "noShelter": 141
     },
     {
-      "code": "P0028",
-      "name": "Provincie Zuid-Holland",
-      "type": "provincie",
-      "total": 390,
-      "inaccessible": 293,
-      "pct": 75,
-      "wheelchair": 150,
-      "visual": 288,
-      "noShelter": 81
-    },
-    {
       "code": "P0025",
       "name": "Provincie Gelderland",
       "type": "provincie",
@@ -479,6 +468,17 @@
       "wheelchair": 326,
       "visual": 508,
       "noShelter": 319
+    },
+    {
+      "code": "P0028",
+      "name": "Provincie Zuid-Holland",
+      "type": "provincie",
+      "total": 390,
+      "inaccessible": 287,
+      "pct": 74,
+      "wheelchair": 147,
+      "visual": 284,
+      "noShelter": 81
     },
     {
       "code": "P0029",
@@ -518,10 +518,10 @@
       "name": "Provincie Noord-Holland",
       "type": "provincie",
       "total": 321,
-      "inaccessible": 180,
+      "inaccessible": 181,
       "pct": 56,
-      "wheelchair": 141,
-      "visual": 140,
+      "wheelchair": 142,
+      "visual": 141,
       "noShelter": 91
     },
     {
@@ -608,20 +608,20 @@
     {
       "type": "gemeente",
       "label": "Gemeente",
-      "total": 37306,
-      "inaccessible": 24305,
+      "total": 37299,
+      "inaccessible": 24292,
       "pct": 65,
-      "wheelchair": 17430,
-      "visual": 22867
+      "wheelchair": 17423,
+      "visual": 22853
     },
     {
       "type": "provincie",
       "label": "Provincie",
       "total": 4262,
-      "inaccessible": 3059,
+      "inaccessible": 3054,
       "pct": 72,
-      "wheelchair": 2130,
-      "visual": 2875
+      "wheelchair": 2128,
+      "visual": 2872
     },
     {
       "type": "waterschap",
@@ -636,10 +636,10 @@
       "type": "rijkswaterstaat",
       "label": "Rijkswaterstaat",
       "total": 167,
-      "inaccessible": 120,
-      "pct": 72,
+      "inaccessible": 119,
+      "pct": 71,
       "wheelchair": 81,
-      "visual": 115
+      "visual": 114
     }
   ],
   "conclusions": {

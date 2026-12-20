@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-19T06:12:01.337Z",
+  "generated": "2026-12-20T06:12:31.501Z",
   "totals": {
-    "totalBusQuays": 42539,
-    "inaccessibleBusQuays": 28204,
+    "totalBusQuays": 42518,
+    "inaccessibleBusQuays": 28200,
     "authorities": 382
   },
   "authorities": {
@@ -43844,8 +43844,8 @@
       "email": "gemeente@s-hertogenbosch.nl",
       "website": "http://www.s-hertogenbosch.nl",
       "phone": "(073) 615 51 55",
-      "totalBusQuays": 339,
-      "inaccessibleCount": 165,
+      "totalBusQuays": 329,
+      "inaccessibleCount": 162,
       "stops": [
         {
           "code": "NL:Q:63000300",
@@ -44296,34 +44296,6 @@
           "concessionProvider": "PNB"
         },
         {
-          "code": "NL:Q:63005300",
-          "name": "Graafsebaan",
-          "town": "'s-Hertogenbosch",
-          "street": "Graafsebaan",
-          "lat": 51.703241,
-          "lon": 5.360092,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 79,
-          "mutationDate": "2019-02-07",
-          "concessionProvider": "PNB"
-        },
-        {
-          "code": "NL:Q:63005290",
-          "name": "Graafsebaan",
-          "town": "'s-Hertogenbosch",
-          "street": "Graafsebaan",
-          "lat": 51.703628,
-          "lon": 5.360584,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 258,
-          "mutationDate": "2019-02-07",
-          "concessionProvider": "PNB"
-        },
-        {
           "code": "NL:Q:63000004",
           "name": "Halte t.h.v. spoor 1 (perronweg)",
           "town": "'s-Hertogenbosch",
@@ -44503,20 +44475,6 @@
           "visuallyAccessible": false,
           "compassDirection": 286,
           "mutationDate": "2019-03-14",
-          "concessionProvider": "PNB"
-        },
-        {
-          "code": "NL:Q:63006330",
-          "name": "Hinthamereinde",
-          "town": "'s-Hertogenbosch",
-          "street": "Hinthamereinde",
-          "lat": 51.689875,
-          "lon": 5.31573,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 198,
-          "mutationDate": "2019-02-07",
           "concessionProvider": "PNB"
         },
         {
@@ -44909,34 +44867,6 @@
           "visuallyAccessible": false,
           "compassDirection": 143,
           "mutationDate": "2019-03-14",
-          "concessionProvider": "PNB"
-        },
-        {
-          "code": "NL:Q:63005980",
-          "name": "Rubensstraat",
-          "town": "'s-Hertogenbosch",
-          "street": "Elzenstraat",
-          "lat": 51.695839,
-          "lon": 5.323994,
-          "shelter": true,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 235,
-          "mutationDate": "2019-02-07",
-          "concessionProvider": "PNB"
-        },
-        {
-          "code": "NL:Q:63005970",
-          "name": "Rubensstraat",
-          "town": "'s-Hertogenbosch",
-          "street": "Rubensstraat",
-          "lat": 51.696487,
-          "lon": 5.325512,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 68,
-          "mutationDate": "2019-02-07",
           "concessionProvider": "PNB"
         },
         {
@@ -45987,6 +45917,34 @@
           "visuallyAccessible": false,
           "compassDirection": 348,
           "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63005290",
+          "name": "Graafsebaan",
+          "town": "Rosmalen",
+          "street": "Graafsebaan",
+          "lat": 51.703628,
+          "lon": 5.360584,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 258,
+          "mutationDate": "2019-02-07",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63005300",
+          "name": "Graafsebaan",
+          "town": "Rosmalen",
+          "street": "Graafsebaan",
+          "lat": 51.703241,
+          "lon": 5.360092,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 79,
+          "mutationDate": "2019-02-07",
           "concessionProvider": "PNB"
         },
         {
@@ -101665,34 +101623,6 @@
       "inaccessibleCount": 16,
       "stops": [
         {
-          "code": "NL:Q:63140200",
-          "name": "Maliskamp",
-          "town": "'s-Hertogenbosch",
-          "street": "Graafsebaan",
-          "lat": 51.709069,
-          "lon": 5.383397,
-          "shelter": true,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 80,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "PNB"
-        },
-        {
-          "code": "NL:Q:63140250",
-          "name": "Maliskamp",
-          "town": "'s-Hertogenbosch",
-          "street": "Graafsebaan 059",
-          "lat": 51.708754,
-          "lon": 5.379534,
-          "shelter": true,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 255,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "PNB"
-        },
-        {
           "code": "NL:Q:72100040",
           "name": "Liesbos",
           "town": "Breda",
@@ -101759,6 +101689,34 @@
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
           "compassDirection": 0,
+          "mutationDate": "2020-02-19",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63140200",
+          "name": "Maliskamp",
+          "town": "Rosmalen",
+          "street": "Graafsebaan",
+          "lat": 51.709069,
+          "lon": 5.383397,
+          "shelter": true,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 80,
+          "mutationDate": "2020-02-19",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63140250",
+          "name": "Maliskamp",
+          "town": "Rosmalen",
+          "street": "Graafsebaan 059",
+          "lat": 51.708754,
+          "lon": 5.379534,
+          "shelter": true,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 255,
           "mutationDate": "2020-02-19",
           "concessionProvider": "PNB"
         },
@@ -165121,7 +165079,7 @@
       "email": "contact@breda.nl",
       "website": "http://www.breda.nl",
       "phone": "14 076",
-      "totalBusQuays": 361,
+      "totalBusQuays": 365,
       "inaccessibleCount": 124,
       "stops": [
         {
@@ -171160,8 +171118,8 @@
       "email": "gemeente@vught.nl",
       "website": "http://www.vught.nl",
       "phone": "(073) 658 06 80",
-      "totalBusQuays": 97,
-      "inaccessibleCount": 45,
+      "totalBusQuays": 82,
+      "inaccessibleCount": 44,
       "stops": [
         {
           "code": "NL:Q:62120040",
@@ -171580,20 +171538,6 @@
           "wheelchairAccessible": false,
           "visuallyAccessible": true,
           "compassDirection": 90,
-          "mutationDate": "2019-02-07",
-          "concessionProvider": "PNB"
-        },
-        {
-          "code": "NL:Q:62112000",
-          "name": "Kampenhout",
-          "town": "Vught",
-          "street": "Meierijsingel",
-          "lat": 51.638697,
-          "lon": 5.283236,
-          "shelter": true,
-          "wheelchairAccessible": true,
-          "visuallyAccessible": false,
-          "compassDirection": 270,
           "mutationDate": "2019-02-07",
           "concessionProvider": "PNB"
         },

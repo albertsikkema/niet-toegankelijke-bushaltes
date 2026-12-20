@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-19T06:12:01.350Z",
+  "generated": "2026-12-20T06:12:31.511Z",
   "totals": {
-    "totalBusQuays": 42539,
-    "inaccessibleBusQuays": 28204,
+    "totalBusQuays": 42518,
+    "inaccessibleBusQuays": 28200,
     "inaccessiblePct": 66,
-    "wheelchairInaccessible": 20334,
+    "wheelchairInaccessible": 20331,
     "wheelchairPct": 48,
-    "visuallyInaccessible": 26564,
+    "visuallyInaccessible": 26560,
     "visualPct": 62
   },
   "worstGemeentes": [
@@ -295,7 +295,7 @@
       "code": "G0758",
       "name": "Gemeente Breda",
       "type": "gemeente",
-      "total": 361,
+      "total": 365,
       "inaccessible": 124,
       "pct": 34,
       "wheelchair": 33,
@@ -608,11 +608,11 @@
     {
       "type": "gemeente",
       "label": "Gemeente",
-      "total": 37299,
-      "inaccessible": 24292,
+      "total": 37278,
+      "inaccessible": 24288,
       "pct": 65,
-      "wheelchair": 17423,
-      "visual": 22853
+      "wheelchair": 17420,
+      "visual": 22849
     },
     {
       "type": "provincie",
@@ -644,9 +644,9 @@
   ],
   "conclusions": {
     "hasZeroPct": false,
-    "gemeentesOver50": 262,
+    "gemeentesOver50": 263,
     "totalGemeentes": 343,
-    "gemeentesOver50Pct": 76,
+    "gemeentesOver50Pct": 77,
     "visualPct": 62,
     "wheelchairPct": 48,
     "wsPct": 95,

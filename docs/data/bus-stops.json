@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-21T06:19:26.390Z",
+  "generated": "2026-12-22T06:14:38.726Z",
   "totals": {
-    "totalBusQuays": 42518,
-    "inaccessibleBusQuays": 28200,
+    "totalBusQuays": 42508,
+    "inaccessibleBusQuays": 28196,
     "authorities": 382
   },
   "authorities": {
@@ -43844,8 +43844,8 @@
       "email": "gemeente@s-hertogenbosch.nl",
       "website": "http://www.s-hertogenbosch.nl",
       "phone": "(073) 615 51 55",
-      "totalBusQuays": 329,
-      "inaccessibleCount": 162,
+      "totalBusQuays": 319,
+      "inaccessibleCount": 159,
       "stops": [
         {
           "code": "NL:Q:63000300",
@@ -44142,20 +44142,6 @@
           "concessionProvider": "PNB"
         },
         {
-          "code": "NL:Q:63005630",
-          "name": "Dommelstraat",
-          "town": "'s-Hertogenbosch",
-          "street": "Dommelstraat",
-          "lat": 51.687853,
-          "lon": 5.333391,
-          "shelter": true,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 100,
-          "mutationDate": "2019-02-07",
-          "concessionProvider": "PNB"
-        },
-        {
           "code": "NL:Q:63006190",
           "name": "Eerste Morgendreef",
           "town": "'s-Hertogenbosch",
@@ -44265,20 +44251,6 @@
           "visuallyAccessible": false,
           "compassDirection": 265,
           "mutationDate": null,
-          "concessionProvider": "PNB"
-        },
-        {
-          "code": "NL:Q:63005920",
-          "name": "Geulweg",
-          "town": "'s-Hertogenbosch",
-          "street": "Geulweg",
-          "lat": 51.691276,
-          "lon": 5.330249,
-          "shelter": true,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 268,
-          "mutationDate": "2019-02-07",
           "concessionProvider": "PNB"
         },
         {
@@ -44590,20 +44562,6 @@
           "concessionProvider": "PNB"
         },
         {
-          "code": "NL:Q:63000060",
-          "name": "Lambooijbrug",
-          "town": "'s-Hertogenbosch",
-          "street": "Maastrichtseweg",
-          "lat": 51.688369,
-          "lon": 5.323875,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 52,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "PNB"
-        },
-        {
           "code": "NL:Q:63015250",
           "name": "Lugteren",
           "town": "'s-Hertogenbosch",
@@ -44832,12 +44790,12 @@
           "name": "Rivierenplein",
           "town": "'s-Hertogenbosch",
           "street": "Rijnstraat",
-          "lat": 51.690583,
-          "lon": 5.329468,
+          "lat": 51.690985,
+          "lon": 5.32998,
           "shelter": false,
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
-          "compassDirection": 89,
+          "compassDirection": 0,
           "mutationDate": null,
           "concessionProvider": "PNB"
         },
@@ -44923,20 +44881,6 @@
           "visuallyAccessible": false,
           "compassDirection": 180,
           "mutationDate": "2019-03-14",
-          "concessionProvider": "PNB"
-        },
-        {
-          "code": "NL:Q:63005880",
-          "name": "Scheldestraat",
-          "town": "'s-Hertogenbosch",
-          "street": "Scheldestraat",
-          "lat": 51.692006,
-          "lon": 5.335469,
-          "shelter": true,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 8,
-          "mutationDate": "2019-02-07",
           "concessionProvider": "PNB"
         },
         {
@@ -45262,20 +45206,6 @@
           "concessionProvider": "PNB"
         },
         {
-          "code": "NL:Q:63015240",
-          "name": "Zilverwilg",
-          "town": "'s-Hertogenbosch",
-          "street": "Zilverspar",
-          "lat": 51.72584,
-          "lon": 5.293196,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 313,
-          "mutationDate": "2019-03-14",
-          "concessionProvider": "PNB"
-        },
-        {
           "code": "NL:Q:63000150",
           "name": "Zuid Willemsvaart",
           "town": "'s-Hertogenbosch",
@@ -45413,6 +45343,34 @@
           "visuallyAccessible": false,
           "compassDirection": 221,
           "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63147770",
+          "name": "Meerwijkweg",
+          "town": "Empel",
+          "street": "Meerwijkweg",
+          "lat": 51.733577,
+          "lon": 5.316704,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 263,
+          "mutationDate": "2019-02-07",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63147730",
+          "name": "Tarweakker",
+          "town": "Empel",
+          "street": "Tarweakker",
+          "lat": 51.735846,
+          "lon": 5.323041,
+          "shelter": true,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 255,
+          "mutationDate": "2019-02-07",
           "concessionProvider": "PNB"
         },
         {
@@ -90906,34 +90864,6 @@
       "inaccessibleCount": 22,
       "stops": [
         {
-          "code": "NL:Q:62240190",
-          "name": "De Lucht",
-          "town": "Geffen",
-          "street": "Bosschebaan",
-          "lat": 51.728925,
-          "lon": 5.477885,
-          "shelter": true,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 254,
-          "mutationDate": "2019-02-07",
-          "concessionProvider": "PNB"
-        },
-        {
-          "code": "NL:Q:62241120",
-          "name": "De Lucht",
-          "town": "Geffen",
-          "street": "Bosschebaan",
-          "lat": 51.728853,
-          "lon": 5.477957,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 72,
-          "mutationDate": "2019-02-07",
-          "concessionProvider": "PNB"
-        },
-        {
           "code": "NL:Q:62350130",
           "name": "Achterste Groes",
           "town": "Heesch",
@@ -91015,6 +90945,34 @@
           "visuallyAccessible": false,
           "compassDirection": 90,
           "mutationDate": "2020-02-19",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:62241120",
+          "name": "De Lucht",
+          "town": "Heesch",
+          "street": "Bosschebaan",
+          "lat": 51.728853,
+          "lon": 5.477957,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 72,
+          "mutationDate": "2019-02-07",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:62240190",
+          "name": "De Lucht",
+          "town": "Heesch",
+          "street": "Bosschebaan",
+          "lat": 51.728925,
+          "lon": 5.477885,
+          "shelter": true,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 254,
+          "mutationDate": "2019-02-07",
           "concessionProvider": "PNB"
         },
         {
@@ -108700,7 +108658,7 @@
       "website": "http://www.sint-michielsgestel.nl",
       "phone": "(073) 553 11 11",
       "totalBusQuays": 72,
-      "inaccessibleCount": 38,
+      "inaccessibleCount": 37,
       "stops": [
         {
           "code": "NL:Q:63240020",
@@ -109120,20 +109078,6 @@
           "visuallyAccessible": false,
           "compassDirection": 327,
           "mutationDate": null,
-          "concessionProvider": "PNB"
-        },
-        {
-          "code": "NL:Q:63351200",
-          "name": "Gestelseweg",
-          "town": "Sint-Michielsgestel",
-          "street": "GESTELSEWEG",
-          "lat": 51.638113,
-          "lon": 5.375414,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 246,
-          "mutationDate": "2020-02-19",
           "concessionProvider": "PNB"
         },
         {

@@ -1,5 +1,7 @@
 # Niet met de bus?
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=netherlands-inaccessible-bus-stops)
+
 An interactive map of **inaccessible bus stops in the Netherlands**, with a built-in tool to email the responsible road authorities (*wegbeheerders*) and request accessibility improvements. Of the 42,000+ bus stops in the Netherlands, roughly 67% are not fully accessible.
 
 [Live site](https://nietmetdebus.nl/)

@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-22T06:14:38.739Z",
+  "generated": "2026-12-23T06:13:58.885Z",
   "totals": {
-    "totalBusQuays": 42508,
-    "inaccessibleBusQuays": 28196,
+    "totalBusQuays": 42581,
+    "inaccessibleBusQuays": 28209,
     "inaccessiblePct": 66,
-    "wheelchairInaccessible": 20327,
+    "wheelchairInaccessible": 20340,
     "wheelchairPct": 48,
-    "visuallyInaccessible": 26556,
+    "visuallyInaccessible": 26570,
     "visualPct": 62
   },
   "worstGemeentes": [
@@ -148,12 +148,12 @@
       "code": "G0363",
       "name": "Gemeente Amsterdam",
       "type": "gemeente",
-      "total": 1100,
-      "inaccessible": 491,
+      "total": 1104,
+      "inaccessible": 495,
       "pct": 45,
-      "wheelchair": 378,
-      "visual": 468,
-      "noShelter": 260
+      "wheelchair": 382,
+      "visual": 472,
+      "noShelter": 264
     },
     {
       "code": "G0114",
@@ -339,12 +339,12 @@
       "code": "G0363",
       "name": "Gemeente Amsterdam",
       "type": "gemeente",
-      "total": 1100,
-      "inaccessible": 491,
+      "total": 1104,
+      "inaccessible": 495,
       "pct": 45,
-      "wheelchair": 378,
-      "visual": 468,
-      "noShelter": 260
+      "wheelchair": 382,
+      "visual": 472,
+      "noShelter": 264
     },
     {
       "code": "G0080",
@@ -406,11 +406,11 @@
       "name": "Gemeente Enschede",
       "type": "gemeente",
       "total": 320,
-      "inaccessible": 261,
+      "inaccessible": 263,
       "pct": 82,
-      "wheelchair": 85,
-      "visual": 257,
-      "noShelter": 121
+      "wheelchair": 87,
+      "visual": 258,
+      "noShelter": 123
     }
   ],
   "provincies": [
@@ -418,12 +418,12 @@
       "code": "P0023",
       "name": "Provincie Overijssel",
       "type": "provincie",
-      "total": 564,
-      "inaccessible": 552,
+      "total": 567,
+      "inaccessible": 555,
       "pct": 98,
-      "wheelchair": 378,
-      "visual": 549,
-      "noShelter": 400
+      "wheelchair": 381,
+      "visual": 552,
+      "noShelter": 403
     },
     {
       "code": "P0022",
@@ -441,11 +441,11 @@
       "name": "Provincie Flevoland",
       "type": "provincie",
       "total": 174,
-      "inaccessible": 135,
-      "pct": 78,
-      "wheelchair": 103,
-      "visual": 132,
-      "noShelter": 65
+      "inaccessible": 137,
+      "pct": 79,
+      "wheelchair": 105,
+      "visual": 134,
+      "noShelter": 67
     },
     {
       "code": "P0026",
@@ -462,7 +462,7 @@
       "code": "P0025",
       "name": "Provincie Gelderland",
       "type": "provincie",
-      "total": 724,
+      "total": 722,
       "inaccessible": 536,
       "pct": 74,
       "wheelchair": 326,
@@ -608,20 +608,20 @@
     {
       "type": "gemeente",
       "label": "Gemeente",
-      "total": 37268,
-      "inaccessible": 24284,
+      "total": 37340,
+      "inaccessible": 24292,
       "pct": 65,
-      "wheelchair": 17416,
-      "visual": 22845
+      "wheelchair": 17424,
+      "visual": 22854
     },
     {
       "type": "provincie",
       "label": "Provincie",
-      "total": 4262,
-      "inaccessible": 3054,
+      "total": 4263,
+      "inaccessible": 3059,
       "pct": 72,
-      "wheelchair": 2128,
-      "visual": 2872
+      "wheelchair": 2133,
+      "visual": 2877
     },
     {
       "type": "waterschap",
@@ -644,9 +644,9 @@
   ],
   "conclusions": {
     "hasZeroPct": false,
-    "gemeentesOver50": 263,
+    "gemeentesOver50": 260,
     "totalGemeentes": 343,
-    "gemeentesOver50Pct": 77,
+    "gemeentesOver50Pct": 76,
     "visualPct": 62,
     "wheelchairPct": 48,
     "wsPct": 95,

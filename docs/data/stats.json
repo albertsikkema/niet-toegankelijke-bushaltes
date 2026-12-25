@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-24T06:14:03.933Z",
+  "generated": "2026-12-25T06:14:02.928Z",
   "totals": {
-    "totalBusQuays": 42581,
-    "inaccessibleBusQuays": 28209,
+    "totalBusQuays": 42578,
+    "inaccessibleBusQuays": 28180,
     "inaccessiblePct": 66,
-    "wheelchairInaccessible": 20340,
+    "wheelchairInaccessible": 20335,
     "wheelchairPct": 48,
-    "visuallyInaccessible": 26570,
+    "visuallyInaccessible": 26542,
     "visualPct": 62
   },
   "worstGemeentes": [
@@ -148,12 +148,12 @@
       "code": "G0363",
       "name": "Gemeente Amsterdam",
       "type": "gemeente",
-      "total": 1104,
-      "inaccessible": 495,
+      "total": 1106,
+      "inaccessible": 496,
       "pct": 45,
       "wheelchair": 382,
-      "visual": 472,
-      "noShelter": 264
+      "visual": 473,
+      "noShelter": 265
     },
     {
       "code": "G0114",
@@ -339,12 +339,12 @@
       "code": "G0363",
       "name": "Gemeente Amsterdam",
       "type": "gemeente",
-      "total": 1104,
-      "inaccessible": 495,
+      "total": 1106,
+      "inaccessible": 496,
       "pct": 45,
       "wheelchair": 382,
-      "visual": 472,
-      "noShelter": 264
+      "visual": 473,
+      "noShelter": 265
     },
     {
       "code": "G0080",
@@ -528,12 +528,12 @@
       "code": "P0030",
       "name": "Provincie Noord-Brabant",
       "type": "provincie",
-      "total": 222,
-      "inaccessible": 114,
+      "total": 220,
+      "inaccessible": 112,
       "pct": 51,
-      "wheelchair": 82,
-      "visual": 87,
-      "noShelter": 85
+      "wheelchair": 80,
+      "visual": 85,
+      "noShelter": 83
     },
     {
       "code": "P0020",
@@ -596,41 +596,41 @@
       "code": "W0655",
       "name": "Hollandse Delta",
       "type": "waterschap",
-      "total": 130,
-      "inaccessible": 120,
-      "pct": 92,
-      "wheelchair": 110,
-      "visual": 120,
-      "noShelter": 100
+      "total": 126,
+      "inaccessible": 118,
+      "pct": 94,
+      "wheelchair": 108,
+      "visual": 118,
+      "noShelter": 98
     }
   ],
   "authorityTypes": [
     {
       "type": "gemeente",
       "label": "Gemeente",
-      "total": 37340,
-      "inaccessible": 24292,
+      "total": 37343,
+      "inaccessible": 24267,
       "pct": 65,
-      "wheelchair": 17424,
-      "visual": 22854
+      "wheelchair": 17423,
+      "visual": 22830
     },
     {
       "type": "provincie",
       "label": "Provincie",
-      "total": 4263,
-      "inaccessible": 3059,
+      "total": 4261,
+      "inaccessible": 3057,
       "pct": 72,
-      "wheelchair": 2133,
-      "visual": 2877
+      "wheelchair": 2131,
+      "visual": 2875
     },
     {
       "type": "waterschap",
       "label": "Waterschap",
-      "total": 680,
-      "inaccessible": 648,
-      "pct": 95,
-      "wheelchair": 632,
-      "visual": 641
+      "total": 676,
+      "inaccessible": 646,
+      "pct": 96,
+      "wheelchair": 630,
+      "visual": 639
     },
     {
       "type": "rijkswaterstaat",
@@ -649,7 +649,7 @@
     "gemeentesOver50Pct": 76,
     "visualPct": 62,
     "wheelchairPct": 48,
-    "wsPct": 95,
+    "wsPct": 96,
     "bestCityName": "Gemeente Amersfoort",
     "bestCityPct": 6,
     "bestCityTotal": 286,

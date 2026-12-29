@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-28T06:19:40.180Z",
+  "generated": "2026-12-29T06:14:39.180Z",
   "totals": {
-    "totalBusQuays": 42578,
-    "inaccessibleBusQuays": 28180,
+    "totalBusQuays": 42548,
+    "inaccessibleBusQuays": 28160,
     "inaccessiblePct": 66,
-    "wheelchairInaccessible": 20335,
+    "wheelchairInaccessible": 20317,
     "wheelchairPct": 48,
-    "visuallyInaccessible": 26542,
+    "visuallyInaccessible": 26522,
     "visualPct": 62
   },
   "worstGemeentes": [
@@ -270,17 +270,6 @@
       "noShelter": 81
     },
     {
-      "code": "G0772",
-      "name": "Gemeente Eindhoven",
-      "type": "gemeente",
-      "total": 412,
-      "inaccessible": 138,
-      "pct": 33,
-      "wheelchair": 37,
-      "visual": 133,
-      "noShelter": 53
-    },
-    {
       "code": "G0392",
       "name": "Gemeente Haarlem",
       "type": "gemeente",
@@ -301,6 +290,17 @@
       "wheelchair": 33,
       "visual": 121,
       "noShelter": 50
+    },
+    {
+      "code": "G0772",
+      "name": "Gemeente Eindhoven",
+      "type": "gemeente",
+      "total": 412,
+      "inaccessible": 139,
+      "pct": 34,
+      "wheelchair": 38,
+      "visual": 134,
+      "noShelter": 54
     },
     {
       "code": "G0344",
@@ -608,11 +608,11 @@
     {
       "type": "gemeente",
       "label": "Gemeente",
-      "total": 37343,
-      "inaccessible": 24267,
+      "total": 37314,
+      "inaccessible": 24248,
       "pct": 65,
-      "wheelchair": 17423,
-      "visual": 22830
+      "wheelchair": 17406,
+      "visual": 22811
     },
     {
       "type": "provincie",

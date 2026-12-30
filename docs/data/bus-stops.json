@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-29T06:14:39.169Z",
+  "generated": "2026-12-30T06:14:11.591Z",
   "totals": {
-    "totalBusQuays": 42548,
-    "inaccessibleBusQuays": 28160,
+    "totalBusQuays": 42541,
+    "inaccessibleBusQuays": 28159,
     "authorities": 381
   },
   "authorities": {
@@ -43886,7 +43886,7 @@
       "email": "gemeente@s-hertogenbosch.nl",
       "website": "http://www.s-hertogenbosch.nl",
       "phone": "(073) 615 51 55",
-      "totalBusQuays": 286,
+      "totalBusQuays": 285,
       "inaccessibleCount": 145,
       "stops": [
         {
@@ -44226,20 +44226,6 @@
           "concessionProvider": "PNB"
         },
         {
-          "code": "NL:Q:63000140",
-          "name": "Grevelingen",
-          "town": "'s-Hertogenbosch",
-          "street": "Rijnstraat",
-          "lat": 51.690212,
-          "lon": 5.323872,
-          "shelter": true,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 81,
-          "mutationDate": "2019-02-07",
-          "concessionProvider": "PNB"
-        },
-        {
           "code": "NL:Q:63000110",
           "name": "Grevelingen",
           "town": "'s-Hertogenbosch",
@@ -44250,6 +44236,20 @@
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
           "compassDirection": 254,
+          "mutationDate": "2019-02-07",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63000140",
+          "name": "Grevelingen",
+          "town": "'s-Hertogenbosch",
+          "street": "Rijnstraat",
+          "lat": 51.690212,
+          "lon": 5.323872,
+          "shelter": true,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 81,
           "mutationDate": "2019-02-07",
           "concessionProvider": "PNB"
         },
@@ -44538,10 +44538,10 @@
           "name": "Mgr. Diepenstraat",
           "town": "'s-Hertogenbosch",
           "street": "Mgr. Diepenstraat",
-          "lat": 51.698637,
-          "lon": 5.312122,
+          "lat": 51.698607,
+          "lon": 5.312132,
           "shelter": false,
-          "wheelchairAccessible": false,
+          "wheelchairAccessible": true,
           "visuallyAccessible": false,
           "compassDirection": 333,
           "mutationDate": "2019-02-07",
@@ -45812,8 +45812,8 @@
           "name": "Rietpad",
           "town": "Rosmalen",
           "street": "Laaghemaal",
-          "lat": 51.723679,
-          "lon": 5.354131,
+          "lat": 51.723556,
+          "lon": 5.353319,
           "shelter": false,
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
@@ -45829,7 +45829,7 @@
           "lat": 51.723688,
           "lon": 5.353176,
           "shelter": false,
-          "wheelchairAccessible": false,
+          "wheelchairAccessible": true,
           "visuallyAccessible": false,
           "compassDirection": 251,
           "mutationDate": null,
@@ -85252,7 +85252,7 @@
           "code": "NL:Q:63290250",
           "name": "Achterweg",
           "town": "Herpt",
-          "street": "",
+          "street": "Herptseweg",
           "lat": 51.725706,
           "lon": 5.152688,
           "shelter": false,
@@ -105499,7 +105499,7 @@
       "email": "Gemeente@oss.nl",
       "website": "http://www.oss.nl",
       "phone": "14 0412",
-      "totalBusQuays": 134,
+      "totalBusQuays": 130,
       "inaccessibleCount": 108,
       "stops": [
         {
@@ -106889,20 +106889,6 @@
           "concessionProvider": "PNB"
         },
         {
-          "code": "NL:Q:62640330",
-          "name": "Kerkstraat",
-          "town": "Overlangel",
-          "street": "",
-          "lat": 51.774957,
-          "lon": 5.672627,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 52,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "PNB"
-        },
-        {
           "code": "NL:Q:62640340",
           "name": "Kerkstraat",
           "town": "Overlangel",
@@ -106914,6 +106900,20 @@
           "visuallyAccessible": false,
           "compassDirection": 236,
           "mutationDate": "2019-02-07",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:62640330",
+          "name": "Kerkstraat",
+          "town": "Overlangel",
+          "street": "Kerkstraat",
+          "lat": 51.774957,
+          "lon": 5.672627,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 52,
+          "mutationDate": "2020-02-19",
           "concessionProvider": "PNB"
         },
         {
@@ -116246,8 +116246,8 @@
       "email": "info@goirle.nl",
       "website": "http://www.goirle.nl",
       "phone": "(013) 531 06 10",
-      "totalBusQuays": 60,
-      "inaccessibleCount": 20,
+      "totalBusQuays": 58,
+      "inaccessibleCount": 19,
       "stops": [
         {
           "code": "NL:Q:73019010",
@@ -116260,20 +116260,6 @@
           "wheelchairAccessible": true,
           "visuallyAccessible": false,
           "compassDirection": 350,
-          "mutationDate": "2019-02-07",
-          "concessionProvider": "PNB"
-        },
-        {
-          "code": "NL:Q:73010210",
-          "name": "Baarsven",
-          "town": "Goirle",
-          "street": "Baronielaan",
-          "lat": 51.528706,
-          "lon": 5.050869,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 148,
           "mutationDate": "2019-02-07",
           "concessionProvider": "PNB"
         },
@@ -171066,20 +171052,6 @@
           "concessionProvider": "PNB"
         },
         {
-          "code": "NL:Q:62311020",
-          "name": "Torenstraat",
-          "town": "Helvoirt",
-          "street": "",
-          "lat": 51.636223,
-          "lon": 5.23254,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 153,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "PNB"
-        },
-        {
           "code": "NL:Q:62311030",
           "name": "Torenstraat",
           "town": "Helvoirt",
@@ -171090,6 +171062,20 @@
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
           "compassDirection": 333,
+          "mutationDate": "2020-02-19",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:62311020",
+          "name": "Torenstraat",
+          "town": "Helvoirt",
+          "street": "Torenstraat",
+          "lat": 51.63617,
+          "lon": 5.232479,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 153,
           "mutationDate": "2020-02-19",
           "concessionProvider": "PNB"
         },
@@ -255692,7 +255678,7 @@
           "code": "NL:Q:64006930",
           "name": "Looiakkerstraat",
           "town": "Eindhoven",
-          "street": "",
+          "street": "Aalsterweg",
           "lat": 51.426278,
           "lon": 5.486242,
           "shelter": false,
@@ -277496,6 +277482,20 @@
       "inaccessibleCount": 50,
       "stops": [
         {
+          "code": "NL:Q:65170311",
+          "name": "Boelakkers",
+          "town": "Heeze",
+          "street": "De Boelakkers",
+          "lat": 51.368143,
+          "lon": 5.584996,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 139,
+          "mutationDate": "2019-03-01",
+          "concessionProvider": "PNB"
+        },
+        {
           "code": "NL:Q:65170300",
           "name": "Boelakkers",
           "town": "Heeze",
@@ -277507,20 +277507,6 @@
           "visuallyAccessible": false,
           "compassDirection": 318,
           "mutationDate": null,
-          "concessionProvider": "PNB"
-        },
-        {
-          "code": "NL:Q:65170311",
-          "name": "Boelakkers",
-          "town": "Heeze",
-          "street": "",
-          "lat": 51.368143,
-          "lon": 5.584996,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 139,
-          "mutationDate": "2019-03-01",
           "concessionProvider": "PNB"
         },
         {
@@ -278157,7 +278143,7 @@
           "code": "NL:Q:65260131",
           "name": "Providentia",
           "town": "Sterksel",
-          "street": "",
+          "street": "Albertlaan",
           "lat": 51.359881,
           "lon": 5.62383,
           "shelter": false,
@@ -317894,7 +317880,7 @@
           "code": "NL:Q:64310010",
           "name": "Busstation Eersel",
           "town": "Eersel",
-          "street": "",
+          "street": "Molenweg",
           "lat": 51.365317,
           "lon": 5.320876,
           "shelter": true,
@@ -322617,6 +322603,31 @@
         }
       ]
     },
+    "ROOMPOT": {
+      "type": "privaat",
+      "name": "ROOMPOT",
+      "email": null,
+      "website": null,
+      "phone": null,
+      "totalBusQuays": 1,
+      "inaccessibleCount": 1,
+      "stops": [
+        {
+          "code": "NL:Q:65420081",
+          "name": "De Bikkels",
+          "town": "Vlierden",
+          "street": "Biesdeel",
+          "lat": 51.454215,
+          "lon": 5.750737,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 200,
+          "mutationDate": "2019-02-07",
+          "concessionProvider": "PNB"
+        }
+      ]
+    },
     "G1706": {
       "type": "gemeente",
       "name": "Gemeente Cranendonck",
@@ -327163,6 +327174,81 @@
           "compassDirection": 146,
           "mutationDate": "2006-01-01",
           "concessionProvider": "VRA"
+        }
+      ]
+    },
+    "KEMPENHGHE": {
+      "type": "privaat",
+      "name": "KEMPENHGHE",
+      "email": null,
+      "website": null,
+      "phone": null,
+      "totalBusQuays": 1,
+      "inaccessibleCount": 1,
+      "stops": [
+        {
+          "code": "NL:Q:65260121",
+          "name": "Kempenhaeghe",
+          "town": "Heeze",
+          "street": "Sterkselseweg",
+          "lat": 51.36328,
+          "lon": 5.595184,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 320,
+          "mutationDate": "2019-02-07",
+          "concessionProvider": "PNB"
+        }
+      ]
+    },
+    "ZKHGELDROP": {
+      "type": "privaat",
+      "name": "ZKHGELDROP",
+      "email": null,
+      "website": null,
+      "phone": null,
+      "totalBusQuays": 1,
+      "inaccessibleCount": 1,
+      "stops": [
+        {
+          "code": "NL:Q:65110990",
+          "name": "Ziekenhuis Hoofdingang",
+          "town": "Geldrop",
+          "street": "Bogardeind",
+          "lat": 51.419403,
+          "lon": 5.557745,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 180,
+          "mutationDate": "2019-02-07",
+          "concessionProvider": "PNB"
+        }
+      ]
+    },
+    "INTSCHEIND": {
+      "type": "privaat",
+      "name": "INTSCHEIND",
+      "email": null,
+      "website": null,
+      "phone": null,
+      "totalBusQuays": 1,
+      "inaccessibleCount": 1,
+      "stops": [
+        {
+          "code": "NL:Q:64101510",
+          "name": "Internationale school",
+          "town": "Eindhoven",
+          "street": "Oirschotsedijk",
+          "lat": 51.461866,
+          "lon": 5.430499,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 146,
+          "mutationDate": "2019-02-07",
+          "concessionProvider": "PNB"
         }
       ]
     },
@@ -344279,31 +344365,6 @@
         }
       ]
     },
-    "ZKHGELDROP": {
-      "type": "privaat",
-      "name": "ZKHGELDROP",
-      "email": null,
-      "website": null,
-      "phone": null,
-      "totalBusQuays": 1,
-      "inaccessibleCount": 1,
-      "stops": [
-        {
-          "code": "NL:Q:65110990",
-          "name": "Ziekenhuis Hoofdingang",
-          "town": "Geldrop",
-          "street": "",
-          "lat": 51.419403,
-          "lon": 5.557745,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 180,
-          "mutationDate": "2019-02-07",
-          "concessionProvider": "PNB"
-        }
-      ]
-    },
     "G1652": {
       "type": "gemeente",
       "name": "Gemeente Gemert-Bakel",
@@ -347945,31 +348006,6 @@
         }
       ]
     },
-    "INTSCHEIND": {
-      "type": "privaat",
-      "name": "INTSCHEIND",
-      "email": null,
-      "website": null,
-      "phone": null,
-      "totalBusQuays": 1,
-      "inaccessibleCount": 1,
-      "stops": [
-        {
-          "code": "NL:Q:64101510",
-          "name": "Internationale school",
-          "town": "Eindhoven",
-          "street": "",
-          "lat": 51.461866,
-          "lon": 5.430499,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 146,
-          "mutationDate": "2019-02-07",
-          "concessionProvider": "PNB"
-        }
-      ]
-    },
     "G0202": {
       "type": "gemeente",
       "name": "Gemeente Arnhem",
@@ -351394,31 +351430,6 @@
         }
       ]
     },
-    "KEMPENHGHE": {
-      "type": "privaat",
-      "name": "KEMPENHGHE",
-      "email": null,
-      "website": null,
-      "phone": null,
-      "totalBusQuays": 1,
-      "inaccessibleCount": 1,
-      "stops": [
-        {
-          "code": "NL:Q:65260121",
-          "name": "Kempenhaeghe",
-          "town": "Heeze",
-          "street": "",
-          "lat": 51.36328,
-          "lon": 5.595184,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 320,
-          "mutationDate": "2019-02-07",
-          "concessionProvider": "PNB"
-        }
-      ]
-    },
     "G0376": {
       "type": "gemeente",
       "name": "Gemeente Blaricum",
@@ -351623,31 +351634,6 @@
           "compassDirection": 264,
           "mutationDate": "2020-02-19",
           "concessionProvider": "PNH"
-        }
-      ]
-    },
-    "ROOMPOT": {
-      "type": "privaat",
-      "name": "ROOMPOT",
-      "email": null,
-      "website": null,
-      "phone": null,
-      "totalBusQuays": 1,
-      "inaccessibleCount": 1,
-      "stops": [
-        {
-          "code": "NL:Q:65420081",
-          "name": "De Bikkels",
-          "town": "Vlierden",
-          "street": "",
-          "lat": 51.454215,
-          "lon": 5.750737,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 200,
-          "mutationDate": "2019-02-07",
-          "concessionProvider": "PNB"
         }
       ]
     },

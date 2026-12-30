@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-29T06:14:39.180Z",
+  "generated": "2026-12-30T06:14:11.605Z",
   "totals": {
-    "totalBusQuays": 42548,
-    "inaccessibleBusQuays": 28160,
+    "totalBusQuays": 42541,
+    "inaccessibleBusQuays": 28159,
     "inaccessiblePct": 66,
-    "wheelchairInaccessible": 20317,
+    "wheelchairInaccessible": 20314,
     "wheelchairPct": 48,
-    "visuallyInaccessible": 26522,
+    "visuallyInaccessible": 26521,
     "visualPct": 62
   },
   "worstGemeentes": [
@@ -608,11 +608,11 @@
     {
       "type": "gemeente",
       "label": "Gemeente",
-      "total": 37314,
-      "inaccessible": 24248,
+      "total": 37307,
+      "inaccessible": 24247,
       "pct": 65,
-      "wheelchair": 17406,
-      "visual": 22811
+      "wheelchair": 17403,
+      "visual": 22810
     },
     {
       "type": "provincie",

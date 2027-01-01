@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-31T06:14:23.099Z",
+  "generated": "2027-01-01T06:14:33.170Z",
   "totals": {
-    "totalBusQuays": 42541,
-    "inaccessibleBusQuays": 28159,
+    "totalBusQuays": 42513,
+    "inaccessibleBusQuays": 28152,
     "authorities": 381
   },
   "authorities": {
@@ -43886,8 +43886,8 @@
       "email": "gemeente@s-hertogenbosch.nl",
       "website": "http://www.s-hertogenbosch.nl",
       "phone": "(073) 615 51 55",
-      "totalBusQuays": 285,
-      "inaccessibleCount": 145,
+      "totalBusQuays": 283,
+      "inaccessibleCount": 143,
       "stops": [
         {
           "code": "NL:Q:63000300",
@@ -44139,34 +44139,6 @@
           "visuallyAccessible": false,
           "compassDirection": 135,
           "mutationDate": null,
-          "concessionProvider": "PNB"
-        },
-        {
-          "code": "NL:Q:63007220",
-          "name": "Europalaan",
-          "town": "'s-Hertogenbosch",
-          "street": "Reitscheweg",
-          "lat": 51.711566,
-          "lon": 5.338326,
-          "shelter": true,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 142,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "PNB"
-        },
-        {
-          "code": "NL:Q:63007210",
-          "name": "Europalaan",
-          "town": "'s-Hertogenbosch",
-          "street": "Reitscheweg",
-          "lat": 51.711342,
-          "lon": 5.338731,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 326,
-          "mutationDate": "2020-02-19",
           "concessionProvider": "PNB"
         },
         {
@@ -76605,8 +76577,8 @@
       "email": "gemeente@tilburg.nl",
       "website": "http://www.tilburg.nl",
       "phone": "14 013",
-      "totalBusQuays": 381,
-      "inaccessibleCount": 124,
+      "totalBusQuays": 352,
+      "inaccessibleCount": 122,
       "stops": [
         {
           "code": "NL:Q:73110520",
@@ -76913,20 +76885,6 @@
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
           "compassDirection": 288,
-          "mutationDate": "2019-02-07",
-          "concessionProvider": "PNB"
-        },
-        {
-          "code": "NL:Q:73008770",
-          "name": "Bachlaan",
-          "town": "Tilburg",
-          "street": "Hindemithstraat",
-          "lat": 51.579991,
-          "lon": 5.085532,
-          "shelter": false,
-          "wheelchairAccessible": true,
-          "visuallyAccessible": false,
-          "compassDirection": 91,
           "mutationDate": "2019-02-07",
           "concessionProvider": "PNB"
         },
@@ -78009,20 +77967,6 @@
           "concessionProvider": "PNB"
         },
         {
-          "code": "NL:Q:73009160",
-          "name": "Wagenaarstraat",
-          "town": "Tilburg",
-          "street": "Hoefstraat",
-          "lat": 51.571913,
-          "lon": 5.090086,
-          "shelter": true,
-          "wheelchairAccessible": true,
-          "visuallyAccessible": false,
-          "compassDirection": 152,
-          "mutationDate": "2019-02-07",
-          "concessionProvider": "PNB"
-        },
-        {
           "code": "NL:Q:73009020",
           "name": "Wagnerplein",
           "town": "Tilburg",
@@ -78289,20 +78233,6 @@
           "concessionProvider": "PNB"
         },
         {
-          "code": "NL:Q:73220140",
-          "name": "Kreitenmolenstraat",
-          "town": "Udenhout",
-          "street": "Kreitenmolenstraat",
-          "lat": 51.61231,
-          "lon": 5.141504,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 28,
-          "mutationDate": "2018-12-09",
-          "concessionProvider": "PNB"
-        },
-        {
           "code": "NL:Q:73220130",
           "name": "Kreitenmolenstraat",
           "town": "Udenhout",
@@ -78313,6 +78243,20 @@
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
           "compassDirection": 211,
+          "mutationDate": "2018-12-09",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:73220140",
+          "name": "Kreitenmolenstraat",
+          "town": "Udenhout",
+          "street": "Kreitenmolenstraat",
+          "lat": 51.61231,
+          "lon": 5.141504,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 28,
           "mutationDate": "2018-12-09",
           "concessionProvider": "PNB"
         },
@@ -89344,7 +89288,7 @@
       "website": "http://www.loonopzand.nl",
       "phone": "(0416) 28 91 11",
       "totalBusQuays": 29,
-      "inaccessibleCount": 12,
+      "inaccessibleCount": 11,
       "stops": [
         {
           "code": "NL:Q:73280002",
@@ -89427,20 +89371,6 @@
           "wheelchairAccessible": false,
           "visuallyAccessible": true,
           "compassDirection": 359,
-          "mutationDate": "2019-02-07",
-          "concessionProvider": "PNB"
-        },
-        {
-          "code": "NL:Q:73300130",
-          "name": "Jan de Rooijstraat",
-          "town": "Kaatsheuvel",
-          "street": "Jan de Rooijstraat",
-          "lat": 51.664429,
-          "lon": 5.030825,
-          "shelter": true,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": true,
-          "compassDirection": 179,
           "mutationDate": "2019-02-07",
           "concessionProvider": "PNB"
         },
@@ -118776,7 +118706,7 @@
       "email": "postbus20@enschede.nl",
       "website": "http://www.enschede.nl",
       "phone": "14 053",
-      "totalBusQuays": 320,
+      "totalBusQuays": 322,
       "inaccessibleCount": 263,
       "stops": [
         {
@@ -170769,7 +170699,7 @@
       "website": "http://www.vught.nl",
       "phone": "(073) 658 06 80",
       "totalBusQuays": 82,
-      "inaccessibleCount": 42,
+      "inaccessibleCount": 41,
       "stops": [
         {
           "code": "NL:Q:62120040",
@@ -171175,20 +171105,6 @@
           "visuallyAccessible": false,
           "compassDirection": 139,
           "mutationDate": null,
-          "concessionProvider": "PNB"
-        },
-        {
-          "code": "NL:Q:62111900",
-          "name": "Kampenhout",
-          "town": "Vught",
-          "street": "Meierijsingel",
-          "lat": 51.638607,
-          "lon": 5.283337,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": true,
-          "compassDirection": 90,
-          "mutationDate": "2019-02-07",
           "concessionProvider": "PNB"
         },
         {
@@ -243459,7 +243375,7 @@
         },
         {
           "code": "NL:Q:31000489",
-          "name": "Sporttunnel",
+          "name": "Sportlaan",
           "town": "Ridderkerk",
           "street": "Sportlaan",
           "lat": 51.876939,
@@ -321467,8 +321383,8 @@
       "email": "info@barendrecht.nl",
       "website": "http://www.barendrecht.nl",
       "phone": "14 0180",
-      "totalBusQuays": 87,
-      "inaccessibleCount": 46,
+      "totalBusQuays": 86,
+      "inaccessibleCount": 45,
       "stops": [
         {
           "code": "NL:Q:31000957",
@@ -321496,6 +321412,34 @@
           "visuallyAccessible": false,
           "compassDirection": 0,
           "mutationDate": "2019-03-01",
+          "concessionProvider": "MRDH"
+        },
+        {
+          "code": "NL:Q:31006222",
+          "name": "Barendrecht Centrum",
+          "town": "Barendrecht",
+          "street": "'t Vlak",
+          "lat": 51.85576,
+          "lon": 4.539931,
+          "shelter": true,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 122,
+          "mutationDate": "2020-02-19",
+          "concessionProvider": "MRDH"
+        },
+        {
+          "code": "NL:Q:31003026",
+          "name": "Barendrecht Centrum",
+          "town": "Barendrecht",
+          "street": "'t Vlak",
+          "lat": 51.855868,
+          "lon": 4.540031,
+          "shelter": true,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 301,
+          "mutationDate": "2020-02-19",
           "concessionProvider": "MRDH"
         },
         {
@@ -321608,20 +321552,6 @@
           "visuallyAccessible": false,
           "compassDirection": 1,
           "mutationDate": "2019-03-01",
-          "concessionProvider": "MRDH"
-        },
-        {
-          "code": "NL:Q:31006539",
-          "name": "Gemeentehuis Barendrecht",
-          "town": "Barendrecht",
-          "street": "Rijnstraat",
-          "lat": 51.856776,
-          "lon": 4.538722,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 310,
-          "mutationDate": "2019-03-14",
           "concessionProvider": "MRDH"
         },
         {
@@ -321803,34 +321733,6 @@
           "wheelchairAccessible": false,
           "visuallyAccessible": true,
           "compassDirection": 180,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "MRDH"
-        },
-        {
-          "code": "NL:Q:31003026",
-          "name": "Middenbaan",
-          "town": "Barendrecht",
-          "street": "'t Vlak",
-          "lat": 51.855868,
-          "lon": 4.540031,
-          "shelter": true,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 301,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "MRDH"
-        },
-        {
-          "code": "NL:Q:31006222",
-          "name": "Middenbaan",
-          "town": "Barendrecht",
-          "street": "'t Vlak",
-          "lat": 51.85576,
-          "lon": 4.539931,
-          "shelter": true,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 122,
           "mutationDate": "2020-02-19",
           "concessionProvider": "MRDH"
         },
@@ -336318,7 +336220,7 @@
       "email": "gemeente@alphenaandenrijn.nl",
       "website": "http://www.alphenaandenrijn.nl",
       "phone": "14 0172",
-      "totalBusQuays": 260,
+      "totalBusQuays": 262,
       "inaccessibleCount": 187,
       "stops": [
         {

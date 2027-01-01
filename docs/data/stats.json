@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-31T06:14:23.110Z",
+  "generated": "2027-01-01T06:14:33.185Z",
   "totals": {
-    "totalBusQuays": 42541,
-    "inaccessibleBusQuays": 28159,
+    "totalBusQuays": 42513,
+    "inaccessibleBusQuays": 28152,
     "inaccessiblePct": 66,
-    "wheelchairInaccessible": 20314,
+    "wheelchairInaccessible": 20309,
     "wheelchairPct": 48,
-    "visuallyInaccessible": 26521,
+    "visuallyInaccessible": 26516,
     "visualPct": 62
   },
   "worstGemeentes": [
@@ -259,17 +259,6 @@
       "noShelter": 64
     },
     {
-      "code": "G0855",
-      "name": "Gemeente Tilburg",
-      "type": "gemeente",
-      "total": 381,
-      "inaccessible": 124,
-      "pct": 33,
-      "wheelchair": 86,
-      "visual": 114,
-      "noShelter": 81
-    },
-    {
       "code": "G0392",
       "name": "Gemeente Haarlem",
       "type": "gemeente",
@@ -301,6 +290,17 @@
       "wheelchair": 38,
       "visual": 134,
       "noShelter": 54
+    },
+    {
+      "code": "G0855",
+      "name": "Gemeente Tilburg",
+      "type": "gemeente",
+      "total": 352,
+      "inaccessible": 122,
+      "pct": 35,
+      "wheelchair": 86,
+      "visual": 112,
+      "noShelter": 80
     },
     {
       "code": "G0344",
@@ -405,7 +405,7 @@
       "code": "G0153",
       "name": "Gemeente Enschede",
       "type": "gemeente",
-      "total": 320,
+      "total": 322,
       "inaccessible": 263,
       "pct": 82,
       "wheelchair": 87,
@@ -608,11 +608,11 @@
     {
       "type": "gemeente",
       "label": "Gemeente",
-      "total": 37307,
-      "inaccessible": 24247,
+      "total": 37279,
+      "inaccessible": 24240,
       "pct": 65,
-      "wheelchair": 17403,
-      "visual": 22810
+      "wheelchair": 17398,
+      "visual": 22805
     },
     {
       "type": "provincie",
@@ -644,7 +644,7 @@
   ],
   "conclusions": {
     "hasZeroPct": false,
-    "gemeentesOver50": 260,
+    "gemeentesOver50": 259,
     "totalGemeentes": 343,
     "gemeentesOver50Pct": 76,
     "visualPct": 62,
